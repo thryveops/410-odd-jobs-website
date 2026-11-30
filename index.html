@@ -220,7 +220,7 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "reviewCount": 91,
+      "reviewCount": 96,
       "ratingValue": "5.0",
       "bestRating": "5",
       "worstRating": "1"
@@ -1942,7 +1942,7 @@
             <span class="num">5.0</span>
             <span class="trust-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
           </div>
-          <p class="trust-meta"><span data-review-count>91</span> Reviews · Howard County, MD</p>
+          <p class="trust-meta"><span data-review-count>96</span> Reviews · Howard County, MD</p>
         </div>
       </div>
     </div>
@@ -1965,11 +1965,11 @@
             Verified
           </span>
         </div>
-        <p class="review-text">Ahmad and Jay helped me with my recent in state relocation. They were professional, efficient, careful with all of my belongings and made the entire process smooth and stress free. They offered a reasonable price and were also friendly and helpful throughout. I'm extremely happy with their service and would highly recommend them.</p>
+        <p class="review-text">410 Odd Jobs should be your next call to remove items from your property. Professionals, in-and-out and courteous… Thank you Jayden and Gage!</p>
         <div class="reviewer">
-          <div class="reviewer-avatar">A</div>
+          <div class="reviewer-avatar">F</div>
           <div>
-            <p class="reviewer-name">Ann Maria</p>
+            <p class="reviewer-name">Francina Hunt-Conley</p>
             <p class="reviewer-date">November 2026</p>
           </div>
         </div>
@@ -1982,11 +1982,11 @@
             Verified
           </span>
         </div>
-        <p class="review-text">Highly recommended! Ahmad made everything quick and easy. Jay was along for the pick up and both were super nice and pleasant. I will be reaching out again for the next renovation</p>
+        <p class="review-text">Jayden was very helpful! He helped us remove the wooden crates from our storage units quickly. I would definitely come back to them for future jobs!</p>
         <div class="reviewer">
-          <div class="reviewer-avatar">J</div>
+          <div class="reviewer-avatar">Y</div>
           <div>
-            <p class="reviewer-name">Jeanna Deugwillo</p>
+            <p class="reviewer-name">Yulan Wu</p>
             <p class="reviewer-date">November 2026</p>
           </div>
         </div>
@@ -1999,11 +1999,11 @@
             Verified
           </span>
         </div>
-        <p class="review-text">Ahmad and his team were extremely professional! They helped clean out my dad's house today. I was impressed how quickly they got everything done while being extremely careful. They are reasonably priced and I will be using them for my upcoming move. Thanks Ahmad and Jayden!</p>
+        <p class="review-text">Jayden and Jay were on time, very efficient, and professional. They were focused and completed the project quickly. I highly recommend 410 Odd Jobs!</p>
         <div class="reviewer">
-          <div class="reviewer-avatar">S</div>
+          <div class="reviewer-avatar">R</div>
           <div>
-            <p class="reviewer-name">Sarah Monge</p>
+            <p class="reviewer-name">R Griffin</p>
             <p class="reviewer-date">November 2026</p>
           </div>
         </div>
@@ -2014,7 +2014,7 @@
     <!-- "rest" = total minus the three featured above. Derived by
          scripts/update-review-count.py so there is still only one number
          to change each week. -->
-    <p class="ticker-label">…and <span data-review-count-rest>88</span> more</p>
+    <p class="ticker-label">…and <span data-review-count-rest>93</span> more</p>
   </div>
 
   <!-- Pull-quote ticker. Short verbatim reviews only — long ones stay in the
@@ -2027,7 +2027,7 @@
 
   <div class="container">
     <div class="reviews-cta reveal">
-      <a href="reviews.html" class="btn btn-outline btn-lg">See All <span data-review-count>91</span> Reviews →</a>
+      <a href="reviews.html" class="btn btn-outline btn-lg">See All <span data-review-count>96</span> Reviews →</a>
       <a href="https://search.google.com/local/writereview?placeid=ChIJBfkPVNXE6AURgcKLg98SKTw&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2" target="_blank" rel="noopener" class="btn btn-google">
         <img src="https://www.gstatic.com/images/branding/product/1x/googleg_32dp.png" alt="" width="18">
         Write a Review
@@ -2150,6 +2150,8 @@
           <input type="hidden" name="subject" value="New Quote Request - 410 Odd Jobs">
           <input type="hidden" name="from_name" value="410 Odd Jobs Website">
           <input type="hidden" name="redirect" value="https://410oddjobs.com/index.html?status=success">
+          <!-- Which form the lead came from; the customer's own answer is referral_source. -->
+          <input type="hidden" name="lead_source" value="Homepage">
           <!-- Honeypot spam protection -->
           <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           
@@ -2204,6 +2206,20 @@
           </div>          <div class="form-group">
             <label for="description">Briefly Describe the Job</label>
             <textarea id="description" name="description" placeholder="E.g. 3 old couches, a dresser, and some yard debris from the backyard..."></textarea>
+          </div>
+          <!-- Lead source for Ahmad's CRM. The values are the CRM's own
+               category names so they can be entered as-is. Keep the options
+               identical on index.html, quote/ and junk-removal/. -->
+          <div class="form-group">
+            <label for="referral">How Did You Hear About Us?</label>
+            <select id="referral" name="referral_source" required>
+              <option value="" disabled selected>Select one...</option>
+              <option value="Google Search">Google Search</option>
+              <option value="Google Ad">Google Ad</option>
+              <option value="Facebook/Instagram">Facebook/Instagram</option>
+              <option value="Friend and/or Neighbor">Friend and/or Neighbor</option>
+              <option value="Other">Other</option>
+            </select>
           </div>
           <button type="submit" class="btn btn-red btn-submit">Send My Request →</button>
           <p class="form-note">We typically respond within 1 hour during business hours.</p>

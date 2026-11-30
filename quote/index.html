@@ -383,7 +383,7 @@
 
         <div class="trust-bar">
           <span class="trust-stars">★★★★★</span>
-          <span class="trust-text"><strong>5.0 average</strong> across <strong><span data-review-count>91</span> verified reviews</strong> · <a href="/reviews.html" style="color:var(--red-light);text-decoration:none;">Read them →</a></span>
+          <span class="trust-text"><strong>5.0 average</strong> across <strong><span data-review-count>96</span> verified reviews</strong> · <a href="/reviews.html" style="color:var(--red-light);text-decoration:none;">Read them →</a></span>
         </div>
       </div>
 
@@ -473,6 +473,21 @@
           <div class="form-group">
             <label for="description">Briefly Describe the Job</label>
             <textarea id="description" name="description" placeholder="E.g. 3 old couches, a dresser, and some yard debris from the backyard..."></textarea>
+          </div>
+
+          <!-- Lead source for Ahmad's CRM. The values are the CRM's own
+               category names so they can be entered as-is. Keep the options
+               identical on index.html, quote/ and junk-removal/. -->
+          <div class="form-group">
+            <label for="referral">How Did You Hear About Us?</label>
+            <select id="referral" name="referral_source" required>
+              <option value="" disabled selected>Select one...</option>
+              <option value="Google Search">Google Search</option>
+              <option value="Google Ad">Google Ad</option>
+              <option value="Facebook/Instagram">Facebook/Instagram</option>
+              <option value="Friend and/or Neighbor">Friend and/or Neighbor</option>
+              <option value="Other">Other</option>
+            </select>
           </div>
 
           <button type="submit" class="btn btn-red btn-submit">Get My Free Quote →</button>
