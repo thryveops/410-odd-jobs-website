@@ -486,6 +486,7 @@ a.chip:hover { border-color: var(--red); color: var(--red-light); }
 .chips-note a { color: var(--red-light); }
 
 .area-groups { display: grid; grid-template-columns: 2fr 1fr; gap: 1.2rem; }
+.area-groups.single { grid-template-columns: 1fr; max-width: 900px; margin: 0 auto; }
 .area-group {
   background: var(--black-2); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem;
 }

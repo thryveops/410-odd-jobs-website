@@ -1249,6 +1249,79 @@
     .city:nth-child(2n) { border-right: none; }
     .city:nth-last-child(-n+2) { border-bottom: none; }
 
+    /* ─── HOLIDAY PROMO (seasonal: delete this block and the section
+       marked HOLIDAY PROMO below after the holidays) ─────────────── */
+    .holiday-promo {
+      position: relative; overflow: hidden; color: #fff;
+      padding: 4.2rem 0 3.4rem;
+      background:
+        radial-gradient(700px 320px at 85% 20%, oklch(45% 0.2 25 / 0.35), transparent 70%),
+        linear-gradient(160deg, oklch(24% 0.06 160), oklch(17% 0.04 258));
+      border-top: 1px solid oklch(35% 0.06 160); border-bottom: 1px solid oklch(35% 0.06 160);
+    }
+    .hp-lights { position: absolute; top: 0; left: 0; right: 0; height: 48px; pointer-events: none; }
+    .hp-lights svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hp-lights path { fill: none; stroke: oklch(30% 0.03 150); stroke-width: 2; vector-effect: non-scaling-stroke; }
+    .hp-bulb {
+      position: absolute; width: 10px; height: 15px; margin-left: -5px;
+      border-radius: 45% 45% 50% 50% / 35% 35% 65% 65%;
+      transform: rotate(var(--tilt)); transform-origin: 50% -4px;
+      background: var(--c); box-shadow: 0 0 9px 2px var(--c);
+      animation: hp-twinkle 2.6s ease-in-out var(--d) infinite;
+    }
+    .hp-bulb::before { content: ''; position: absolute; top: -4px; left: 2px; width: 6px; height: 5px; border-radius: 2px; background: oklch(28% 0.02 150); }
+    .hp-bulb.red { --c: oklch(62% 0.24 25); } .hp-bulb.gold { --c: oklch(86% 0.16 85); }
+    .hp-bulb.green { --c: oklch(70% 0.2 150); } .hp-bulb.blue { --c: oklch(66% 0.17 250); }
+    @keyframes hp-twinkle { 50% { opacity: 0.55; box-shadow: 0 0 3px 0 var(--c); } }
+    .holiday-promo-inner {
+      display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center;
+      width: min(1200px, 92%); margin: 0 auto;
+    }
+    .holiday-promo .hp-label {
+      font-family: var(--font-head); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em;
+      text-transform: uppercase; color: oklch(86% 0.16 85); margin-bottom: 0.6rem;
+    }
+    .holiday-promo h2 {
+      font-family: var(--font-head); font-weight: 700; text-transform: uppercase; line-height: 1.05;
+      font-size: clamp(2rem, 4.4vw, 3rem); margin-bottom: 0.9rem; color: #fff;
+    }
+    .holiday-promo h2 em { font-style: normal; color: oklch(70% 0.22 25); }
+    .holiday-promo p { color: oklch(88% 0.02 160); font-size: 1.05rem; max-width: 52ch; margin-bottom: 1.3rem; }
+    .hp-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.6rem; padding: 0; }
+    .hp-chips li {
+      padding: 0.4rem 0.8rem; border-radius: 999px; font-size: 0.85rem;
+      background: oklch(100% 0 0 / 0.08); border: 1px solid oklch(100% 0 0 / 0.16); color: #fff;
+    }
+    .hp-ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hp-ctas a {
+      display: inline-flex; align-items: center; padding: 0.85rem 1.4rem; border-radius: 6px;
+      font-family: var(--font-head); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      text-decoration: none; font-size: 0.95rem; transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .hp-ctas .hp-primary { background: var(--red); color: #fff; }
+    .hp-ctas .hp-primary:hover { background: var(--red-light); transform: translateY(-1px); }
+    .hp-ctas .hp-secondary { border: 2px solid oklch(100% 0 0 / 0.35); color: #fff; }
+    .hp-ctas .hp-secondary:hover { border-color: #fff; }
+    .hp-photo {
+      position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 1206 / 2144;
+      max-height: 420px; justify-self: center; box-shadow: 0 24px 50px -20px oklch(0% 0 0 / 0.8);
+      border: 1px solid oklch(100% 0 0 / 0.15);
+    }
+    .hp-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hp-tag {
+      position: absolute; left: 0.6rem; font-family: var(--font-head); font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 5px; color: #fff;
+    }
+    .hp-tag.before { top: 0.6rem; background: oklch(15% 0.04 258 / 0.8); }
+    .hp-tag.after { top: calc(50% + 0.6rem); background: var(--red); }
+    @media (max-width: 800px) {
+      .holiday-promo-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+      .hp-photo { display: none; }
+      .hp-bulb:nth-of-type(even) { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hp-bulb { animation: none; } }
+    /* ─── end HOLIDAY PROMO ─────────────────────────────────── */
+
     /* Towns with their own page link to it (built by scripts/build-pages.py).
        The rest stay plain .city divs until their page exists. */
     a.city {
@@ -1713,6 +1786,39 @@
   </div>
 </section>
 
+<!-- HOLIDAY PROMO (seasonal): Ahmad asked for the holiday cleanout page
+     on the main page, right below the hero. Delete this section and the
+     HOLIDAY PROMO CSS block after the holidays. -->
+<section class="holiday-promo" aria-labelledby="holiday-promo-title">
+  <div class="hp-lights" aria-hidden="true">
+    <svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,4 Q150,40 300,4 M300,4 Q450,40 600,4 M600,4 Q750,40 900,4 M900,4 Q1050,40 1200,4"/></svg>
+    <span class="hp-bulb red" style="left:1.56%;top:8.2px;--tilt:18deg;--d:0.44s"></span><span class="hp-bulb gold" style="left:4.69%;top:15.0px;--tilt:12deg;--d:2.87s"></span><span class="hp-bulb green" style="left:7.81%;top:19.5px;--tilt:8deg;--d:0.05s"></span><span class="hp-bulb blue" style="left:10.94%;top:21.7px;--tilt:2deg;--d:0.99s"></span><span class="hp-bulb red" style="left:14.06%;top:21.7px;--tilt:-2deg;--d:2.97s"></span><span class="hp-bulb gold" style="left:17.19%;top:19.5px;--tilt:-8deg;--d:2.01s"></span><span class="hp-bulb green" style="left:20.31%;top:15.0px;--tilt:-12deg;--d:1.39s"></span><span class="hp-bulb blue" style="left:23.44%;top:8.2px;--tilt:-18deg;--d:0.59s"></span><span class="hp-bulb red" style="left:26.56%;top:8.2px;--tilt:18deg;--d:0.48s"></span><span class="hp-bulb gold" style="left:29.69%;top:15.0px;--tilt:12deg;--d:0.15s"></span><span class="hp-bulb green" style="left:32.81%;top:19.5px;--tilt:8deg;--d:2.67s"></span><span class="hp-bulb blue" style="left:35.94%;top:21.7px;--tilt:2deg;--d:2.50s"></span><span class="hp-bulb red" style="left:39.06%;top:21.7px;--tilt:-2deg;--d:2.04s"></span><span class="hp-bulb gold" style="left:42.19%;top:19.5px;--tilt:-8deg;--d:0.30s"></span><span class="hp-bulb green" style="left:45.31%;top:15.0px;--tilt:-12deg;--d:0.47s"></span><span class="hp-bulb blue" style="left:48.44%;top:8.2px;--tilt:-18deg;--d:1.68s"></span><span class="hp-bulb red" style="left:51.56%;top:8.2px;--tilt:18deg;--d:1.39s"></span><span class="hp-bulb gold" style="left:54.69%;top:15.0px;--tilt:12deg;--d:2.15s"></span><span class="hp-bulb green" style="left:57.81%;top:19.5px;--tilt:8deg;--d:2.83s"></span><span class="hp-bulb blue" style="left:60.94%;top:21.7px;--tilt:2deg;--d:2.48s"></span><span class="hp-bulb red" style="left:64.06%;top:21.7px;--tilt:-2deg;--d:1.21s"></span><span class="hp-bulb gold" style="left:67.19%;top:19.5px;--tilt:-8deg;--d:0.01s"></span><span class="hp-bulb green" style="left:70.31%;top:15.0px;--tilt:-12deg;--d:2.77s"></span><span class="hp-bulb blue" style="left:73.44%;top:8.2px;--tilt:-18deg;--d:0.27s"></span><span class="hp-bulb red" style="left:76.56%;top:8.2px;--tilt:18deg;--d:0.90s"></span><span class="hp-bulb gold" style="left:79.69%;top:15.0px;--tilt:12deg;--d:1.90s"></span><span class="hp-bulb green" style="left:82.81%;top:19.5px;--tilt:8deg;--d:1.25s"></span><span class="hp-bulb blue" style="left:85.94%;top:21.7px;--tilt:2deg;--d:0.29s"></span><span class="hp-bulb red" style="left:89.06%;top:21.7px;--tilt:-2deg;--d:2.86s"></span><span class="hp-bulb gold" style="left:92.19%;top:19.5px;--tilt:-8deg;--d:0.86s"></span><span class="hp-bulb green" style="left:95.31%;top:15.0px;--tilt:-12deg;--d:2.54s"></span><span class="hp-bulb blue" style="left:98.44%;top:8.2px;--tilt:-18deg;--d:1.44s"></span>
+  </div>
+  <div class="holiday-promo-inner">
+    <div>
+      <p class="hp-label">🎄 Seasonal Service</p>
+      <h2 id="holiday-promo-title">Holiday <em>Cleanouts</em></h2>
+      <p>Can't reach the decorations? Garage too full to park in? We clear it out before guests arrive, or get the house back after the holidays.</p>
+      <ul class="hp-chips">
+        <li>Broken lights &amp; decorations</li>
+        <li>Old artificial trees</li>
+        <li>Garage &amp; storage rooms</li>
+        <li>Furniture the new one replaced</li>
+      </ul>
+      <div class="hp-ctas">
+        <a href="/holiday-cleanouts/" class="hp-primary">See Holiday Cleanouts →</a>
+        <a href="sms:+14435186074" class="hp-secondary">Text a Photo</a>
+      </div>
+    </div>
+    <a href="/holiday-cleanouts/" class="hp-photo" aria-label="Holiday cleanouts: storage room before and after">
+      <img src="assets/images/gal-storage-cleanout.webp" width="600" height="1067" alt="Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor" loading="lazy" decoding="async">
+      <span class="hp-tag before">Before</span>
+      <span class="hp-tag after">After</span>
+    </a>
+  </div>
+</section>
+<!-- end HOLIDAY PROMO -->
+
 <!-- SERVICES -->
 <section id="services">
   <div class="container">
@@ -2143,7 +2249,7 @@
       <div>
         <div class="cities-grid reveal reveal-delay-1">
           <a class="city" href="/service-areas/ellicott-city-md/">Ellicott City</a>
-          <div class="city">Columbia</div>
+          <a class="city" href="/service-areas/columbia-md/">Columbia</a>
           <div class="city">Clarksville</div>
           <a class="city" href="/service-areas/marriottsville-md/">Marriottsville</a>
           <div class="city">Woodstock</div>
@@ -2315,7 +2421,7 @@
       <h5>Service Areas</h5>
       <ul>
         <li><a href="/service-areas/ellicott-city-md/">Ellicott City</a></li>
-        <li>Columbia</li>
+        <li><a href="/service-areas/columbia-md/">Columbia</a></li>
         <li>Clarksville</li>
         <li><a href="/service-areas/marriottsville-md/">Marriottsville</a></li>
         <li><a href="/service-areas/">+ all service areas</a></li>

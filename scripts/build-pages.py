@@ -852,7 +852,7 @@ def build_holiday(data, reviews, total):
   <div class="container">
     <span class="section-label">Where We Work</span>
     <h2 class="section-title">Holiday Cleanouts Near You</h2>
-    <p class="section-sub">All of Howard County, plus nearby Eldersburg and Sykesville.</p>
+    <p class="section-sub">All of Howard County.</p>
     <div class="chips">
 {town_chips}
     </div>
@@ -896,12 +896,21 @@ def build_hub(data, reviews, total):
     ]
     # Same order as the homepage grid, so the two lists read the same.
     assert sorted(howard) == sorted(howard_order), "hub Howard list out of sync with homepage"
+    # Carroll County towns get their own group only when one is built
+    # (Eldersburg and Sykesville are deferred in pages.json for now).
     carroll = [t["name"] for t in data["towns"] if t["county_group"] == "carroll"]
+    carroll_group = f"""
+      <div class="area-group">
+        <h2>Nearby Carroll County</h2>
+        <ul>
+          {''.join(li(n) for n in carroll)}
+        </ul>
+      </div>""" if carroll else ""
 
     schema = {"@context": "https://schema.org", "@graph": [breadcrumb_schema(crumbs)]}
     points = [
         ("All of Howard County", "every city and neighborhood, from Ellicott City to West Friendship"),
-        ("Nearby Carroll County", "including Eldersburg and Sykesville"),
+        ("Owner-led, locally operated", "based in Ellicott City, not a national franchise"),
         ("Same-day &amp; next-day service", "depending on team availability"),
         ("Upfront volume pricing", "you pay for the space your items take in our truck"),
     ]
@@ -911,19 +920,13 @@ def build_hub(data, reviews, total):
     <span class="section-label">Find Your Town</span>
     <h2 class="section-title">Where We Work</h2>
     <p class="section-sub">{hub['intro']}</p>
-    <div class="area-groups">
+    <div class="area-groups{'' if carroll else ' single'}">
       <div class="area-group">
         <h2>Howard County</h2>
         <ul>
           {''.join(li(n) for n in howard_order)}
         </ul>
-      </div>
-      <div class="area-group">
-        <h2>Nearby Carroll County</h2>
-        <ul>
-          {''.join(li(n) for n in carroll)}
-        </ul>
-      </div>
+      </div>{carroll_group}
     </div>
     <p class="chips-note">Not seeing your town? Call <a href="tel:4435186074" data-conversion="call" data-call-location="hub">(443) 518-6074</a>. We may still be able to help.</p>
   </div>

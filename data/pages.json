@@ -112,6 +112,74 @@
       ]
     },
     {
+      "slug": "columbia-md",
+      "name": "Columbia",
+      "county": "Howard County",
+      "county_group": "howard",
+      "title": "Junk Removal in Columbia, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal, apartment and townhouse move-outs, garage and estate cleanouts in Columbia, MD, all ten villages. Upfront pricing, same-day when available. Call (443) 518-6074.",
+      "eyebrow": "Columbia, MD · All Ten Villages",
+      "hero_sub": "Furniture and appliance removal, apartment and townhouse move-outs, garage clear-outs and full estate cleanouts in every Columbia village, from Wilde Lake to River Hill.",
+      "intro_heading": "Junk Removal in Every Columbia Village",
+      "intro": [
+        "Columbia is one of the places we work most. It was planned from the start by James Rouse, who founded it in 1967 as a set of villages, each with its own neighborhoods and village center. That's why a job here can look so different from one street to the next: an apartment move-out in one village, a townhouse garage in another, a single-family basement in a third.",
+        "We handle all of it. For apartments and townhouses, that usually means stairs, tight hallways and a parking lot instead of a driveway, so we plan where the truck goes and take furniture apart when it won't fit through a doorway. For houses, it's the garage, the basement and the room that turned into storage. You get a price up front based on how much space your items take in the truck, and our crew does all the lifting.",
+        "Usable items get donated, what can be recycled gets recycled, and the landfill comes last. Text a photo and we'll tell you what it costs and when we can be there."
+      ],
+      "facts": [
+        [
+          "ZIP codes",
+          "21044, 21045 and 21046"
+        ],
+        [
+          "County",
+          "Howard County"
+        ],
+        [
+          "Villages",
+          "Ten, including Wilde Lake, Oakland Mills, Long Reach and River Hill"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Couches, mattresses, appliances, electronics, and garage, basement and storage room clear-outs.",
+        "moving": "Apartment and townhouse moves, single heavy items, and loading help for PODS and moving containers.",
+        "estate": "Full-house estate cleanouts and downsizing help, handled carefully and at your pace."
+      },
+      "faq_local": [
+        {
+          "q": "Do you work in every Columbia village?",
+          "a": "Yes. We cover all of Columbia, from Wilde Lake and Oakland Mills to Long Reach, Hickory Ridge and River Hill, plus Town Center. Just tell us your address when you book."
+        },
+        {
+          "q": "I'm moving out of an apartment or townhouse. Can you take what I'm not keeping?",
+          "a": "Yes. We haul off the furniture and boxes you're leaving behind, and we can help with the move itself. Customers have had us clear furniture out of apartments the same day they called, depending on availability."
+        },
+        {
+          "q": "Do I need my village's approval to have a shed or swing set taken down?",
+          "a": "Possibly. Columbia's villages each review exterior changes to homes, separately from county permits, so check your village's architectural guidelines or call the village office before removing an outdoor structure. Clearing out what's inside a shed or garage is just junk removal."
+        }
+      ],
+      "hazmat": "howard",
+      "photos": [
+        "bedroom",
+        "garage",
+        "patio"
+      ],
+      "reviews": [
+        "Logan Edwards",
+        "Brian Auth",
+        "Sean McKenzie"
+      ]
+    },
+    {
       "slug": "marriottsville-md",
       "name": "Marriottsville",
       "county": "Howard, Carroll & Baltimore Counties",
@@ -177,142 +245,6 @@
         "William",
         "Kelley Marianetti",
         "Cynthia Graham"
-      ]
-    },
-    {
-      "slug": "eldersburg-md",
-      "name": "Eldersburg",
-      "county": "Carroll County",
-      "county_group": "carroll",
-      "title": "Junk Removal in Eldersburg, MD | 410 Odd Jobs LLC",
-      "meta": "Junk removal, moving help and garage and estate cleanouts in Eldersburg, MD. Local, owner-led crew with upfront volume pricing. Call or text (443) 518-6074.",
-      "eyebrow": "Eldersburg, MD · Carroll County",
-      "hero_sub": "Garage clear-outs, furniture and appliance removal, moving help and estate cleanouts across Eldersburg, from the Liberty Road corridor out toward the reservoir.",
-      "intro_heading": "Junk Removal for Eldersburg Homes",
-      "intro": [
-        "Eldersburg is one of the largest communities in Carroll County, centered where Liberty Road (Route 26) meets Route 32, with Liberty Reservoir along its eastern edge. It's mostly family neighborhoods, and family neighborhoods fill up garages, basements and spare rooms.",
-        "That's exactly the kind of work we do: clearing a garage so a car fits again, hauling out the couch that got replaced, emptying a basement before a move, or loading a moving container. You get a price up front based on how much space your items take in the truck, and our crew does every bit of the lifting.",
-        "Carroll County residents can self-haul to the Northern Landfill in Westminster, but that means borrowing a truck, loading it yourself and paying the disposal fee. We load, haul, donate what's still usable, and recycle what we can."
-      ],
-      "facts": [
-        [
-          "Mailing address",
-          "Most Eldersburg addresses use Sykesville, MD 21784"
-        ],
-        [
-          "County",
-          "Carroll County"
-        ],
-        [
-          "Main roads",
-          "Liberty Road (Route 26) and Route 32"
-        ],
-        [
-          "Self-haul option",
-          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
-        ],
-        [
-          "Hours",
-          "Mon–Sat, 8am–6pm"
-        ]
-      ],
-      "services": {
-        "junk": "Garage and basement clear-outs, old furniture, mattresses, appliances and outdoor junk.",
-        "moving": "Local moves, single heavy items, and loading help for PODS and other moving containers.",
-        "estate": "Full-house estate cleanouts and pre-sale clear-outs, handled carefully from start to finish."
-      },
-      "faq_local": [
-        {
-          "q": "Do you serve Eldersburg even though it's in Carroll County?",
-          "a": "Yes. Eldersburg is a short drive from our Howard County base, and we're glad to come out. Just tell us your address when you book."
-        },
-        {
-          "q": "My mailing address says Sykesville. Is that you?",
-          "a": "Yes. Most Eldersburg homes share the Sykesville 21784 ZIP code, so it's common for an Eldersburg address to read Sykesville. We cover both."
-        },
-        {
-          "q": "Can you help load a PODS or moving container?",
-          "a": "Yes. We do loading help as well as full local moves. Customers have had us load their containers ahead of a move."
-        }
-      ],
-      "hazmat": "carroll",
-      "photos": [
-        "garage",
-        "bedroom",
-        "patio"
-      ],
-      "reviews": [
-        "Brian Auth",
-        "Engi AbuHaraz",
-        "Alex Sullivan"
-      ]
-    },
-    {
-      "slug": "sykesville-md",
-      "name": "Sykesville",
-      "county": "Carroll County",
-      "county_group": "carroll",
-      "title": "Junk Removal in Sykesville, MD | 410 Odd Jobs LLC",
-      "meta": "Careful junk removal, furniture hauling and estate cleanouts in Sykesville, MD, including older homes near historic Main Street. Call (443) 518-6074.",
-      "eyebrow": "Sykesville, MD · Carroll County",
-      "hero_sub": "Basement and attic clear-outs, furniture removal and full estate cleanouts in Sykesville, with extra care for older homes near historic Main Street.",
-      "intro_heading": "Careful Junk Removal in Historic Sykesville",
-      "intro": [
-        "Sykesville is a small town in southern Carroll County, just across the Patapsco River from western Howard County. Its historic Main Street runs up from the 1883 B&amp;O railroad station, which is now Baldwin's Station restaurant. The houses around it are older, and older houses come with narrow stairs, tight doorways and basements that have been collecting things for decades.",
-        "That changes how a job goes. We protect walls and floors on the way out, and when a dresser or sectional won't fit through a doorway, we take it apart rather than force it. You get a price up front based on how much space the items take in the truck, and we do all of the lifting.",
-        "A lot of our work is estate and family cleanouts: a parent's house, a long-term rental, or a basement nobody has gone through in years. We work at your pace, set aside anything you want to keep, and donate what's still usable."
-      ],
-      "facts": [
-        [
-          "ZIP code",
-          "21784 (shared with Eldersburg)"
-        ],
-        [
-          "County",
-          "Carroll County"
-        ],
-        [
-          "Landmark",
-          "The 1883 B&amp;O station on Main Street, now Baldwin's Station"
-        ],
-        [
-          "Self-haul option",
-          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
-        ],
-        [
-          "Hours",
-          "Mon–Sat, 8am–6pm"
-        ]
-      ],
-      "services": {
-        "junk": "Basement, attic and garage clear-outs, old furniture, appliances and electronics.",
-        "moving": "Local moves and single heavy items, with care for narrow stairs and older floors.",
-        "estate": "Estate and family cleanouts at your pace, with keepsakes set aside and usable items donated."
-      },
-      "faq_local": [
-        {
-          "q": "My house is older with narrow stairs. Can you get big furniture out without damage?",
-          "a": "Yes. We protect walls and floors, and if a piece won't fit through a doorway or stairwell, we take it apart rather than force it. Customers have told us we got oversized furniture out without touching a wall."
-        },
-        {
-          "q": "Can you help clear out a parent's house?",
-          "a": "Yes, and it's work we do often. We can go room by room, set aside anything you want to keep, and handle the rest. You don't need to sort everything before we arrive."
-        },
-        {
-          "q": "Is Sykesville in Howard County or Carroll County?",
-          "a": "Sykesville is in Carroll County, right across the Patapsco River from Howard County. We serve both sides of the river."
-        }
-      ],
-      "hazmat": "carroll",
-      "photos": [
-        "basement",
-        "dresser",
-        "estate-living-room"
-      ],
-      "reviews": [
-        "Sarah Monge",
-        "Scott White",
-        "Justin Miller"
       ]
     },
     {
@@ -453,7 +385,6 @@
     }
   ],
   "unbuilt_howard": [
-    "Columbia",
     "Clarksville",
     "Woodstock",
     "Fulton",
@@ -659,8 +590,8 @@
   },
   "hub": {
     "title": "Service Areas | Junk Removal in Howard County &amp; Nearby | 410 Odd Jobs",
-    "meta": "410 Odd Jobs serves all of Howard County, MD, plus nearby Eldersburg and Sykesville: junk removal, moving and hauling, estate and holiday cleanouts. Call (443) 518-6074.",
-    "intro": "We're based in Ellicott City and cover every community in Howard County, plus nearby towns across the Carroll County line. Pick your town below for local details, or just call: if you're close, we can probably help.",
+    "meta": "410 Odd Jobs serves all of Howard County, MD: junk removal, moving and hauling, estate and holiday cleanouts in Ellicott City, Columbia, Marriottsville and more. Call (443) 518-6074.",
+    "intro": "We're based in Ellicott City and cover every community in Howard County. Pick your town below for local details, or just call: if you're close, we can probably help.",
     "reviews": [
       "Deborah Wilkins",
       "Noah Terry",
@@ -739,7 +670,7 @@
         "items": [
           {
             "q": "What areas do you serve?",
-            "a": "All of Howard County, including Ellicott City, Columbia, Clarksville, Marriottsville, Glenelg and West Friendship, plus nearby Eldersburg and Sykesville. <a href=\"/service-areas/\">See every area we serve</a>."
+            "a": "All of Howard County, including Ellicott City, Columbia, Clarksville, Marriottsville, Glenelg and West Friendship. <a href=\"/service-areas/\">See every area we serve</a>."
           },
           {
             "q": "I'm not on your list. Can you still help?",
@@ -750,7 +681,7 @@
     ],
     "hazmat": {
       "q": "Do you take paint, chemicals or other hazardous materials?",
-      "a": "We don't remove hazardous materials ourselves. Howard County runs a household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season (<a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county HHW page</a>), and Carroll County holds collection events, usually in spring and fall. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
+      "a": "We don't remove hazardous materials ourselves. Howard County runs a household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season; check the <a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county's HHW page</a> for current dates. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
     },
     "reviews": [
       "Jenna Milito",
@@ -774,5 +705,144 @@
       "Laura Rosenberg",
       "Lina Z"
     ]
-  }
+  },
+  "deferred_towns": [
+    {
+      "slug": "eldersburg-md",
+      "name": "Eldersburg",
+      "county": "Carroll County",
+      "county_group": "carroll",
+      "title": "Junk Removal in Eldersburg, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal, moving help and garage and estate cleanouts in Eldersburg, MD. Local, owner-led crew with upfront volume pricing. Call or text (443) 518-6074.",
+      "eyebrow": "Eldersburg, MD · Carroll County",
+      "hero_sub": "Garage clear-outs, furniture and appliance removal, moving help and estate cleanouts across Eldersburg, from the Liberty Road corridor out toward the reservoir.",
+      "intro_heading": "Junk Removal for Eldersburg Homes",
+      "intro": [
+        "Eldersburg is one of the largest communities in Carroll County, centered where Liberty Road (Route 26) meets Route 32, with Liberty Reservoir along its eastern edge. It's mostly family neighborhoods, and family neighborhoods fill up garages, basements and spare rooms.",
+        "That's exactly the kind of work we do: clearing a garage so a car fits again, hauling out the couch that got replaced, emptying a basement before a move, or loading a moving container. You get a price up front based on how much space your items take in the truck, and our crew does every bit of the lifting.",
+        "Carroll County residents can self-haul to the Northern Landfill in Westminster, but that means borrowing a truck, loading it yourself and paying the disposal fee. We load, haul, donate what's still usable, and recycle what we can."
+      ],
+      "facts": [
+        [
+          "Mailing address",
+          "Most Eldersburg addresses use Sykesville, MD 21784"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Main roads",
+          "Liberty Road (Route 26) and Route 32"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Garage and basement clear-outs, old furniture, mattresses, appliances and outdoor junk.",
+        "moving": "Local moves, single heavy items, and loading help for PODS and other moving containers.",
+        "estate": "Full-house estate cleanouts and pre-sale clear-outs, handled carefully from start to finish."
+      },
+      "faq_local": [
+        {
+          "q": "Do you serve Eldersburg even though it's in Carroll County?",
+          "a": "Yes. Eldersburg is a short drive from our Howard County base, and we're glad to come out. Just tell us your address when you book."
+        },
+        {
+          "q": "My mailing address says Sykesville. Is that you?",
+          "a": "Yes. Most Eldersburg homes share the Sykesville 21784 ZIP code, so it's common for an Eldersburg address to read Sykesville. We cover both."
+        },
+        {
+          "q": "Can you help load a PODS or moving container?",
+          "a": "Yes. We do loading help as well as full local moves. Customers have had us load their containers ahead of a move."
+        }
+      ],
+      "hazmat": "carroll",
+      "photos": [
+        "garage",
+        "bedroom",
+        "patio"
+      ],
+      "reviews": [
+        "Brian Auth",
+        "Engi AbuHaraz",
+        "Alex Sullivan"
+      ]
+    },
+    {
+      "slug": "sykesville-md",
+      "name": "Sykesville",
+      "county": "Carroll County",
+      "county_group": "carroll",
+      "title": "Junk Removal in Sykesville, MD | 410 Odd Jobs LLC",
+      "meta": "Careful junk removal, furniture hauling and estate cleanouts in Sykesville, MD, including older homes near historic Main Street. Call (443) 518-6074.",
+      "eyebrow": "Sykesville, MD · Carroll County",
+      "hero_sub": "Basement and attic clear-outs, furniture removal and full estate cleanouts in Sykesville, with extra care for older homes near historic Main Street.",
+      "intro_heading": "Careful Junk Removal in Historic Sykesville",
+      "intro": [
+        "Sykesville is a small town in southern Carroll County, just across the Patapsco River from western Howard County. Its historic Main Street runs up from the 1883 B&amp;O railroad station, which is now Baldwin's Station restaurant. The houses around it are older, and older houses come with narrow stairs, tight doorways and basements that have been collecting things for decades.",
+        "That changes how a job goes. We protect walls and floors on the way out, and when a dresser or sectional won't fit through a doorway, we take it apart rather than force it. You get a price up front based on how much space the items take in the truck, and we do all of the lifting.",
+        "A lot of our work is estate and family cleanouts: a parent's house, a long-term rental, or a basement nobody has gone through in years. We work at your pace, set aside anything you want to keep, and donate what's still usable."
+      ],
+      "facts": [
+        [
+          "ZIP code",
+          "21784 (shared with Eldersburg)"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Landmark",
+          "The 1883 B&amp;O station on Main Street, now Baldwin's Station"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Basement, attic and garage clear-outs, old furniture, appliances and electronics.",
+        "moving": "Local moves and single heavy items, with care for narrow stairs and older floors.",
+        "estate": "Estate and family cleanouts at your pace, with keepsakes set aside and usable items donated."
+      },
+      "faq_local": [
+        {
+          "q": "My house is older with narrow stairs. Can you get big furniture out without damage?",
+          "a": "Yes. We protect walls and floors, and if a piece won't fit through a doorway or stairwell, we take it apart rather than force it. Customers have told us we got oversized furniture out without touching a wall."
+        },
+        {
+          "q": "Can you help clear out a parent's house?",
+          "a": "Yes, and it's work we do often. We can go room by room, set aside anything you want to keep, and handle the rest. You don't need to sort everything before we arrive."
+        },
+        {
+          "q": "Is Sykesville in Howard County or Carroll County?",
+          "a": "Sykesville is in Carroll County, right across the Patapsco River from Howard County. We serve both sides of the river."
+        }
+      ],
+      "hazmat": "carroll",
+      "photos": [
+        "basement",
+        "dresser",
+        "estate-living-room"
+      ],
+      "reviews": [
+        "Sarah Monge",
+        "Scott White",
+        "Justin Miller"
+      ]
+    }
+  ],
+  "_deferred_note": "Eldersburg and Sykesville (Carroll County) are kept here, unbuilt: Ahmad doesn't regularly work there (call, Dec 2026). Move back into towns[] if that changes."
 }
