@@ -267,6 +267,68 @@ def check_orientation(index_html):
             fail(f"{name}: EXIF orientation={value} (will render rotated; bake it in)")
 
 
+def generated_pages():
+    pages = [os.path.join(ROOT, "service-areas", "index.html"),
+             os.path.join(ROOT, "holiday-cleanouts", "index.html")]
+    area_dir = os.path.join(ROOT, "service-areas")
+    if os.path.isdir(area_dir):
+        for slug in sorted(os.listdir(area_dir)):
+            page = os.path.join(area_dir, slug, "index.html")
+            if os.path.isfile(page):
+                pages.append(page)
+    return [p for p in pages if os.path.exists(p)]
+
+
+def check_generated(reviews_html):
+    """The town and holiday pages built by scripts/build-pages.py."""
+    pages = generated_pages()
+    if not pages:
+        return
+    total = len(review_cards(reviews_html))
+    sitemap = read(os.path.join(ROOT, "sitemap.xml"))
+    titles, metas = Counter(), Counter()
+
+    for path in pages:
+        rel = os.path.relpath(path, ROOT)
+        url = "/" + os.path.dirname(rel).replace(os.sep, "/") + "/"
+        html = read(path)
+
+        # Stated review counts must match the real card count.
+        for n in re.findall(r"data-review-count(?![-\w])[^>]*>\s*(\d+)\s*<", html):
+            if int(n) != total:
+                fail(f"{rel}: states {n} reviews but {total} cards exist")
+
+        # Every image and internal link must resolve.
+        for ref in set(re.findall(r'(?:src|srcset|href)="(/[^"#?]*)', html)):
+            target = os.path.join(ROOT, ref.lstrip("/"))
+            if not (os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html"))):
+                fail(f"{rel}: broken reference {ref}")
+
+        # Quoted reviews must be word-for-word what the customer wrote.
+        for quote in re.findall(r'<div class="proof-card">.*?<p>(.*?)</p>', html, re.S):
+            if quote not in reviews_html:
+                fail(f"{rel}: quoted review not found verbatim in reviews.html: {quote[:50]!r}...")
+
+        if f"https://410oddjobs.com{url}" not in sitemap:
+            fail(f"{rel}: {url} is missing from sitemap.xml")
+
+        title = re.search(r"<title>(.*?)</title>", html)
+        meta = re.search(r'<meta name="description" content="([^"]*)"', html)
+        titles[title.group(1) if title else None] += 1
+        metas[meta.group(1) if meta else None] += 1
+
+    # Duplicate titles or descriptions are the clearest sign of templated
+    # pages, which is exactly what these pages must not look like.
+    for label, counter in (("title", titles), ("meta description", metas)):
+        for value, count in counter.items():
+            if value is None:
+                fail(f"a generated page has no {label}")
+            elif count > 1:
+                fail(f"{count} generated pages share the same {label}: {value[:60]!r}")
+
+    notes.append(f"{len(pages)} generated pages: counts, links, reviews and sitemap ok")
+
+
 def main():
     index_html = read(INDEX)
     reviews_html = read(REVIEWS)
@@ -275,6 +337,7 @@ def main():
     check_gallery(index_html)
     check_references(index_html, reviews_html)
     check_orientation(index_html)
+    check_generated(reviews_html)
 
     for note in notes:
         print(f"  ok  {note}")

@@ -44,6 +44,12 @@ UNTAGGED = [
 
 FILES = ["index.html", "reviews.html", "quote/index.html", "junk-removal/index.html"]
 
+# The generated SEO pages (scripts/build-pages.py) carry data-review-count
+# markers too. Globbed rather than listed, so a newly built town page is
+# picked up without anyone remembering to add it here.
+FILES += ["service-areas/index.html", "holiday-cleanouts/index.html"]
+FILES += sorted(str(p) for p in pathlib.Path("service-areas").glob("*/index.html"))
+
 
 def main():
     ap = argparse.ArgumentParser()

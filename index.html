@@ -630,11 +630,20 @@
     /* ─── SERVICES ───────────────────────────────────────── */
     #services { background: var(--black-2); }
 
+    /* Four services: 4 across when they fit, otherwise a balanced 2x2, then
+       one column on phones. auto-fit gave a 3 + 1 layout on most laptops,
+       leaving the fourth card alone beside an empty block. */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 1px;
       background: var(--border);
+    }
+    @media (min-width: 1180px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .services-grid { grid-template-columns: 1fr; }
     }
 
     .service-card {
@@ -1240,6 +1249,31 @@
     .city:nth-child(2n) { border-right: none; }
     .city:nth-last-child(-n+2) { border-bottom: none; }
 
+    /* Towns with their own page link to it (built by scripts/build-pages.py).
+       The rest stay plain .city divs until their page exists. */
+    a.city {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+      text-decoration: none; transition: background 0.2s ease;
+    }
+    a.city::after { content: '→'; opacity: 0.55; transition: transform 0.2s ease, opacity 0.2s ease; }
+    a.city:hover { background: oklch(100% 0 0 / 0.08); }
+    a.city:hover::after { opacity: 1; transform: translateX(3px); }
+    .areas-all {
+      display: inline-block; margin-top: 1.25rem; color: #fff; text-decoration: none;
+      font-family: var(--font-head); font-weight: 600; font-size: 0.9rem;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      border-bottom: 2px solid var(--red); padding-bottom: 2px;
+    }
+    .areas-all:hover { color: oklch(88% 0.08 258); }
+    .service-card .service-more {
+      display: inline-block; margin-top: 1.25rem; text-decoration: none;
+      font-family: var(--font-head); font-weight: 600; font-size: 0.85rem;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--red-light);
+    }
+    .service-card .service-more:hover { text-decoration: underline; }
+    .footer-col ul li a { color: inherit; text-decoration: none; transition: color 0.2s ease; }
+    .footer-col ul li a:hover { color: var(--red-light); }
+
     .areas-note {
       background: oklch(52% 0.17 258 / 0.3);
       border: 1px solid oklch(52% 0.17 258);
@@ -1722,6 +1756,19 @@
           <li>Responsible disposal</li>
         </ul>
       </div>
+      <div class="service-card reveal reveal-delay-3">
+        <span class="service-icon">🎄</span>
+        <h3>Holiday Cleanouts</h3>
+        <p>Make room before guests arrive, or get the house back after. We haul the clutter, the broken decorations and whatever the gifts replaced.</p>
+        <ul class="service-list">
+          <li>Garage & storage room clear-outs</li>
+          <li>Broken lights & old decorations</li>
+          <li>Old artificial trees</li>
+          <li>Replaced furniture & electronics</li>
+          <li>Boxes & packaging</li>
+        </ul>
+        <a href="/holiday-cleanouts/" class="service-more">Holiday cleanouts →</a>
+      </div>
     </div>
   </div>
 </section>
@@ -2083,13 +2130,14 @@
         <div class="areas-note reveal reveal-delay-3">
           📍 Not seeing your city? Give us a call at <strong>(443) 518-6074</strong> — we may still be able to help.
         </div>
+        <a href="/service-areas/" class="areas-all reveal reveal-delay-3">See all service areas →</a>
       </div>
       <div>
         <div class="cities-grid reveal reveal-delay-1">
-          <div class="city">Ellicott City</div>
+          <a class="city" href="/service-areas/ellicott-city-md/">Ellicott City</a>
           <div class="city">Columbia</div>
           <div class="city">Clarksville</div>
-          <div class="city">Marriottsville</div>
+          <a class="city" href="/service-areas/marriottsville-md/">Marriottsville</a>
           <div class="city">Woodstock</div>
           <div class="city">Fulton</div>
           <div class="city">Jessup</div>
@@ -2099,9 +2147,9 @@
           <div class="city">Elkridge</div>
           <div class="city">Dayton</div>
           <div class="city">Glenwood</div>
-          <div class="city">Glenelg</div>
+          <a class="city" href="/service-areas/glenelg-md/">Glenelg</a>
           <div class="city">Highland</div>
-          <div class="city">West Friendship</div>
+          <a class="city" href="/service-areas/west-friendship-md/">West Friendship</a>
         </div>
       </div>
     </div>
@@ -2250,6 +2298,7 @@
         <li>Junk Removal</li>
         <li>Moving & Hauling</li>
         <li>Estate Cleanouts</li>
+        <li><a href="/holiday-cleanouts/">Holiday Cleanouts</a></li>
         <li>Furniture Removal</li>
         <li>Appliance Removal</li>
       </ul>
@@ -2257,11 +2306,11 @@
     <div class="footer-col">
       <h5>Service Areas</h5>
       <ul>
-        <li>Ellicott City</li>
+        <li><a href="/service-areas/ellicott-city-md/">Ellicott City</a></li>
         <li>Columbia</li>
         <li>Clarksville</li>
-        <li>Marriottsville</li>
-        <li>+ all Howard County</li>
+        <li><a href="/service-areas/marriottsville-md/">Marriottsville</a></li>
+        <li><a href="/service-areas/">+ all service areas</a></li>
       </ul>
     </div>
   </div>
