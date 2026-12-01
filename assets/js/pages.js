@@ -111,6 +111,16 @@
     });
   }
 
+  // ─── Holiday animation ───────────────────────────────────────────
+  // Pause the lights and snow while the hero is scrolled out of view, so
+  // they don't burn battery under the rest of the page.
+  var fx = document.querySelector('.holiday-fx');
+  if (fx && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      fx.classList.toggle('paused', !entries[0].isIntersecting);
+    }).observe(fx);
+  }
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

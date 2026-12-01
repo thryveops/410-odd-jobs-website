@@ -27,6 +27,7 @@ import argparse
 import html
 import json
 import pathlib
+import random
 import re
 import sys
 
@@ -358,7 +359,59 @@ def quote_form(page_label, preselect=None):
 """
 
 
-def hero(eyebrow, h1, sub, points, review_total, page_label, preselect=None):
+def holiday_fx():
+    """Twinkling light string and light snowfall for the holiday hero.
+
+    Plain HTML + CSS (assets/css/pages.css, "HOLIDAY FX"), no libraries or
+    image files. Positions come from a fixed-seed random generator, so every
+    build produces identical HTML and `--check` stays stable.
+    """
+    rng = random.Random(410)
+    colors = ["red", "gold", "green", "blue"]
+    swags, per_swag, sag = 3, 9, 26          # three drooping spans of wire
+    bulbs, wire = [], []
+    for sw in range(swags):
+        x0, x1 = sw / swags * 100, (sw + 1) / swags * 100
+        # Wire: quadratic curve from hook to hook, dipping 2*sag at its control point.
+        wire.append(f"M{x0 * 12:.0f},6 Q{(x0 + x1) * 6:.0f},{6 + 2 * sag} {x1 * 12:.0f},6")
+        for i in range(per_swag):
+            t = (i + 0.5) / per_swag
+            x = x0 + (x1 - x0) * t
+            y = 6 + sag * 4 * t * (1 - t)       # matches the quadratic's droop
+            tilt = (t - 0.5) * -40               # bulbs hang square to the wire
+            n = sw * per_swag + i
+            cls = colors[n % len(colors)]
+            # One bulb on the string is dying: it flickers and goes dark, a
+            # nod to the page copy about light strings that don't light.
+            if n == 11:
+                cls += " dead"
+            delay = rng.uniform(0, 3)
+            bulbs.append(
+                f'<span class="bulb {cls}" style="left:{x:.2f}%;top:{y:.1f}px;'
+                f'--tilt:{tilt:.0f}deg;--d:{delay:.2f}s"></span>'
+            )
+    flakes = []
+    for _ in range(34):
+        flakes.append(
+            '<span class="flake" style="'
+            f"left:{rng.uniform(0, 100):.1f}%;"
+            f"--s:{rng.uniform(3, 7):.1f}px;"
+            f"--dur:{rng.uniform(11, 22):.1f}s;"
+            f"--delay:{-rng.uniform(0, 22):.1f}s;"
+            f"--drift:{rng.uniform(-60, 60):.0f}px;"
+            f'--o:{rng.uniform(0.35, 0.85):.2f}"></span>'
+        )
+    return f"""
+  <div class="holiday-fx" aria-hidden="true">
+    <div class="snow">{''.join(flakes)}</div>
+    <div class="lights">
+      <svg class="wire" viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="{' '.join(wire)}"/></svg>
+      {''.join(bulbs)}
+    </div>
+  </div>"""
+
+
+def hero(eyebrow, h1, sub, points, review_total, page_label, preselect=None, fx=""):
     items = "\n".join(
         f"""          <li>
             {CHECK}
@@ -367,7 +420,7 @@ def hero(eyebrow, h1, sub, points, review_total, page_label, preselect=None):
         for bold, rest in points
     )
     return f"""
-<section class="lp-hero has-crumb">
+<section class="lp-hero has-crumb{' hero-holiday' if fx else ''}">{fx}
   <div class="container">
     <div class="lp-grid">
 
@@ -811,7 +864,7 @@ def build_holiday(data, reviews, total):
         head(h["title"], h["meta"], path, schema)
         + header(path)
         + breadcrumb(crumbs)
-        + hero(h["eyebrow"], h["h1"], h["hero_sub"], h["points"], total, "Holiday Cleanouts", "holiday-cleanout")
+        + hero(h["eyebrow"], h["h1"], h["hero_sub"], h["points"], total, "Holiday Cleanouts", "holiday-cleanout", fx=holiday_fx())
         + trust_strip(total)
         + body
         + photos_section(h["photos"], data["photos"], "Cleared Out, Ready for Guests", "Before and after, from recent jobs.")

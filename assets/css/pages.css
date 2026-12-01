@@ -604,6 +604,68 @@ a.chip:hover { border-color: var(--red); color: var(--red-light); }
 @media (max-width: 1000px) { .gal-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 700px)  { .gal-grid { grid-template-columns: repeat(2, 1fr); gap: 0.7rem; } }
 
+/* ─── HOLIDAY FX (holiday hero only; markup from holiday_fx()) ─────────
+   A light string drooping across the top of the hero and soft snowfall
+   behind the content. Decorative only: aria-hidden, no pointer events,
+   sits under the form. Paused when scrolled away (pages.js) and replaced
+   by a still, lit string for people who prefer reduced motion. */
+.lp-hero.hero-holiday { position: relative; overflow: hidden; padding-top: 4.4rem; }
+.hero-holiday > .container { position: relative; z-index: 1; }
+.holiday-fx { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+
+.lights { position: absolute; top: 0; left: 0; right: 0; height: 70px; }
+.wire { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wire path { fill: none; stroke: oklch(32% 0.03 150); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.bulb {
+  position: absolute; width: 11px; height: 17px; margin-left: -5.5px;
+  border-radius: 45% 45% 50% 50% / 35% 35% 65% 65%;
+  transform: rotate(var(--tilt)); transform-origin: 50% -4px;
+  background: var(--c); box-shadow: 0 0 10px 2px var(--c);
+  animation: twinkle 2.6s ease-in-out var(--d) infinite;
+}
+.bulb::before {  /* socket */
+  content: ''; position: absolute; top: -5px; left: 2px; width: 7px; height: 6px;
+  border-radius: 2px; background: oklch(30% 0.02 150);
+}
+.bulb.red   { --c: oklch(62% 0.24 25); }
+.bulb.gold  { --c: oklch(86% 0.16 85); }
+.bulb.green { --c: oklch(70% 0.2 150); }
+.bulb.blue  { --c: oklch(66% 0.17 250); }
+@keyframes twinkle {
+  0%, 100% { opacity: 1; filter: brightness(1.15); }
+  50%      { opacity: 0.55; filter: brightness(0.8); box-shadow: 0 0 4px 0 var(--c); }
+}
+.bulb.dead { animation: dying 7s steps(1, end) 1.5s infinite; }
+@keyframes dying {
+  0%, 30%       { opacity: 1; box-shadow: 0 0 10px 2px var(--c); background: var(--c); }
+  32%, 36%, 40% { opacity: 0.25; box-shadow: none; }
+  34%, 38%      { opacity: 1; box-shadow: 0 0 10px 2px var(--c); }
+  42%, 100%     { opacity: 1; background: oklch(38% 0.02 258); box-shadow: none; }
+}
+
+.snow { position: absolute; inset: 0; }
+.flake {
+  position: absolute; top: -12px; width: var(--s); height: var(--s); border-radius: 50%;
+  background: #fff; opacity: var(--o); filter: blur(0.4px);
+  animation: snowfall var(--dur) linear var(--delay) infinite;
+  will-change: transform;
+}
+@keyframes snowfall {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(var(--drift), 1500px, 0); }
+}
+.holiday-fx.paused .flake, .holiday-fx.paused .bulb { animation-play-state: paused; }
+
+@media (max-width: 700px) {
+  .flake:nth-child(n+19) { display: none; }  /* half the snow on phones */
+  .bulb { width: 9px; height: 14px; margin-left: -4.5px; }
+  .bulb:nth-child(even of .bulb) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flake { display: none; }
+  .bulb, .bulb.dead { animation: none; }
+}
+
 @media (max-width: 1000px) {
   .svc-grid { grid-template-columns: 1fr 1fr; }
   .haul-grid { grid-template-columns: 1fr 1fr; }
