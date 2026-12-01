@@ -18,7 +18,6 @@
     "he operates is listed in the client review email, not asserted here as fact",
     "without his sign-off."
   ],
-
   "shared": {
     "phone_display": "(443) 518-6074",
     "phone_tel": "4435186074",
@@ -43,7 +42,6 @@
       }
     }
   },
-
   "towns": [
     {
       "slug": "ellicott-city-md",
@@ -61,11 +59,26 @@
         "If you're downsizing, settling a parent's estate, clearing a rental between tenants, or just finally dealing with the basement, call or text and tell us what you're looking at. A photo gets you a faster, more accurate quote."
       ],
       "facts": [
-        ["ZIP codes", "21042 and 21043"],
-        ["County", "Howard County (county seat)"],
-        ["Our base", "410 Odd Jobs is based right here"],
-        ["Self-haul option", "Howard County residents can use <a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a> in Marriottsville with proof of residency"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "ZIP codes",
+          "21042 and 21043"
+        ],
+        [
+          "County",
+          "Howard County (county seat)"
+        ],
+        [
+          "Our base",
+          "410 Odd Jobs is based right here"
+        ],
+        [
+          "Self-haul option",
+          "Howard County residents can use <a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a> in Marriottsville with proof of residency"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Couches, mattresses, appliances, old electronics, and the garage, attic or basement clear-out you've been putting off.",
@@ -87,10 +100,17 @@
         }
       ],
       "hazmat": "howard",
-      "photos": ["spare-room", "dresser", "basement"],
-      "reviews": ["Todd Edwards", "Jenna Milito", "Gregory Sinon"]
+      "photos": [
+        "spare-room",
+        "dresser",
+        "basement"
+      ],
+      "reviews": [
+        "Todd Edwards",
+        "Jenna Milito",
+        "Gregory Sinon"
+      ]
     },
-
     {
       "slug": "marriottsville-md",
       "name": "Marriottsville",
@@ -107,11 +127,26 @@
         "Howard County's Alpha Ridge Landfill sits right on Marriottsville Road, and if you have a truck and a free Saturday you can self-haul with proof of residency. Most people call us because they'd rather not load it, drive it and sort it by drop-off area themselves."
       ],
       "facts": [
-        ["ZIP code", "21104"],
-        ["Counties", "Howard, Carroll and Baltimore"],
-        ["Getting here", "Off I-70 via Marriottsville Road"],
-        ["Nearby drop-off", "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a> (Howard County residents only)"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "ZIP code",
+          "21104"
+        ],
+        [
+          "Counties",
+          "Howard, Carroll and Baltimore"
+        ],
+        [
+          "Getting here",
+          "Off I-70 via Marriottsville Road"
+        ],
+        [
+          "Nearby drop-off",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a> (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Shed and garage clear-outs, old furniture, appliances, yard debris, swing sets and hot tubs.",
@@ -133,10 +168,17 @@
         }
       ],
       "hazmat": "howard",
-      "photos": ["hot-tub", "swingset", "yard"],
-      "reviews": ["William", "Kelley Marianetti", "Cynthia Graham"]
+      "photos": [
+        "hot-tub",
+        "swingset",
+        "yard"
+      ],
+      "reviews": [
+        "William",
+        "Kelley Marianetti",
+        "Cynthia Graham"
+      ]
     },
-
     {
       "slug": "eldersburg-md",
       "name": "Eldersburg",
@@ -153,11 +195,26 @@
         "Carroll County residents can self-haul to the Northern Landfill in Westminster, but that means borrowing a truck, loading it yourself and paying the disposal fee. We load, haul, donate what's still usable, and recycle what we can."
       ],
       "facts": [
-        ["Mailing address", "Most Eldersburg addresses use Sykesville, MD 21784"],
-        ["County", "Carroll County"],
-        ["Main roads", "Liberty Road (Route 26) and Route 32"],
-        ["Self-haul option", "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "Mailing address",
+          "Most Eldersburg addresses use Sykesville, MD 21784"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Main roads",
+          "Liberty Road (Route 26) and Route 32"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Garage and basement clear-outs, old furniture, mattresses, appliances and outdoor junk.",
@@ -179,10 +236,17 @@
         }
       ],
       "hazmat": "carroll",
-      "photos": ["garage", "bedroom", "patio"],
-      "reviews": ["Brian Auth", "Engi AbuHaraz", "Alex Sullivan"]
+      "photos": [
+        "garage",
+        "bedroom",
+        "patio"
+      ],
+      "reviews": [
+        "Brian Auth",
+        "Engi AbuHaraz",
+        "Alex Sullivan"
+      ]
     },
-
     {
       "slug": "sykesville-md",
       "name": "Sykesville",
@@ -199,11 +263,26 @@
         "A lot of our work is estate and family cleanouts: a parent's house, a long-term rental, or a basement nobody has gone through in years. We work at your pace, set aside anything you want to keep, and donate what's still usable."
       ],
       "facts": [
-        ["ZIP code", "21784 (shared with Eldersburg)"],
-        ["County", "Carroll County"],
-        ["Landmark", "The 1883 B&amp;O station on Main Street, now Baldwin's Station"],
-        ["Self-haul option", "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "ZIP code",
+          "21784 (shared with Eldersburg)"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Landmark",
+          "The 1883 B&amp;O station on Main Street, now Baldwin's Station"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Basement, attic and garage clear-outs, old furniture, appliances and electronics.",
@@ -225,10 +304,17 @@
         }
       ],
       "hazmat": "carroll",
-      "photos": ["basement", "dresser", "estate-living-room"],
-      "reviews": ["Sarah Monge", "Scott White", "Justin Miller"]
+      "photos": [
+        "basement",
+        "dresser",
+        "estate-living-room"
+      ],
+      "reviews": [
+        "Sarah Monge",
+        "Scott White",
+        "Justin Miller"
+      ]
     },
-
     {
       "slug": "glenelg-md",
       "name": "Glenelg",
@@ -245,11 +331,26 @@
         "If you're getting a house ready to sell, clearing a parent's home, or just reclaiming the garage, call or text us a photo. We'll tell you what it costs and when we can be there."
       ],
       "facts": [
-        ["ZIP code", "21737"],
-        ["County", "Howard County"],
-        ["Location", "South of I-70, between Route 32 and Route 97"],
-        ["Self-haul option", "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "ZIP code",
+          "21737"
+        ],
+        [
+          "County",
+          "Howard County"
+        ],
+        [
+          "Location",
+          "South of I-70, between Route 32 and Route 97"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Garage and basement clear-outs, yard debris, old swing sets, hot tubs, lumber and scrap metal.",
@@ -271,10 +372,17 @@
         }
       ],
       "hazmat": "howard",
-      "photos": ["patio-stone", "yard", "estate-living-room"],
-      "reviews": ["Megan Arthur", "Jack Campbell", "Lina Z"]
+      "photos": [
+        "patio-stone",
+        "yard",
+        "estate-living-room"
+      ],
+      "reviews": [
+        "Megan Arthur",
+        "Jack Campbell",
+        "Lina Z"
+      ]
     },
-
     {
       "slug": "west-friendship-md",
       "name": "West Friendship",
@@ -291,11 +399,26 @@
         "We're a short drive from West Friendship, and plenty of our customers call us back again and again for different jobs. Call or text a photo and we'll give you a straight answer on price and timing."
       ],
       "facts": [
-        ["ZIP code", "21794"],
-        ["County", "Howard County"],
-        ["Landmark", "Howard County Fairgrounds, Fairgrounds Road"],
-        ["Self-haul option", "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"],
-        ["Hours", "Mon–Sat, 8am–6pm"]
+        [
+          "ZIP code",
+          "21794"
+        ],
+        [
+          "County",
+          "Howard County"
+        ],
+        [
+          "Landmark",
+          "Howard County Fairgrounds, Fairgrounds Road"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
       ],
       "services": {
         "junk": "Shed, garage and basement clear-outs, scrap metal, old lumber, furniture and appliances.",
@@ -317,31 +440,106 @@
         }
       ],
       "hazmat": "howard",
-      "photos": ["swingset", "garage", "spare-room"],
-      "reviews": ["Vic Gladstone", "Amy Letts", "Kevin Sockwell"]
+      "photos": [
+        "swingset",
+        "garage",
+        "spare-room"
+      ],
+      "reviews": [
+        "Vic Gladstone",
+        "Amy Letts",
+        "Kevin Sockwell"
+      ]
     }
   ],
-
   "unbuilt_howard": [
-    "Columbia", "Clarksville", "Woodstock", "Fulton", "Jessup", "Savage",
-    "Laurel", "North Laurel", "Elkridge", "Dayton", "Glenwood", "Highland"
+    "Columbia",
+    "Clarksville",
+    "Woodstock",
+    "Fulton",
+    "Jessup",
+    "Savage",
+    "Laurel",
+    "North Laurel",
+    "Elkridge",
+    "Dayton",
+    "Glenwood",
+    "Highland"
   ],
-
   "photos": {
-    "garage":            { "webp": "lp-ba-garage.webp",            "jpg": "garage-cleanout.jpg",             "caption": "Garage Cleanout",            "alt": "Before and after: cluttered garage cleared down to the bare floor" },
-    "basement":          { "webp": "lp-ba-basement.webp",          "jpg": "basement-cleanout.jpg",           "caption": "Basement Cleanout",          "alt": "Before and after: unfinished basement packed with bins and clothes, then emptied" },
-    "yard":              { "webp": "lp-ba-yard.webp",              "jpg": "ba-yard-junk-haul.jpg",           "caption": "Yard Junk Haul",             "alt": "Before and after: large pile of household junk hauled off a yard" },
-    "hot-tub":           { "webp": "lp-ba-hot-tub.webp",           "jpg": "ba-hot-tub-removal.jpg",          "caption": "Hot Tub Removal",            "alt": "Before and after: hot tub removed from a backyard concrete pad" },
-    "estate-living-room":{ "webp": "lp-ba-estate-living-room.webp","jpg": "estate-living-room-cleanout.jpg", "caption": "Estate Cleanout",            "alt": "Before and after: estate living room cleared of furniture" },
-    "patio":             { "webp": "lp-ba-patio.webp",             "jpg": "ba-patio-2.jpeg",                 "caption": "Patio Clear-Out",            "alt": "Before and after: backyard patio cleared of furniture and cabinets" },
-    "patio-stone":       { "webp": "lp-ba-patio-stone.webp",       "jpg": "ba-patio-1.jpeg",                 "caption": "Patio Furniture Removal",    "alt": "Before and after: stone patio cleared of old furniture" },
-    "swingset":          { "webp": "lp-ba-swingset.webp",          "jpg": "ba-yard-swingset.jpg",            "caption": "Swing Set Removal",          "alt": "Before and after: wooden swing set removed from a backyard" },
-    "bedroom":           { "webp": "lp-ba-bedroom.webp",           "jpg": "ba-bedroom-furniture.jpg",        "caption": "Bedroom Furniture Removal",  "alt": "Before and after: bedroom cleared of a bed and nightstands" },
-    "dresser":           { "webp": "lp-ba-dresser.webp",           "jpg": "ba-bedroom-dresser.jpg",          "caption": "Dresser Removal",            "alt": "Before and after: ornate dresser and mirror removed from a bedroom" },
-    "storage-holiday":   { "webp": "lp-ba-storage-holiday.webp",   "jpg": "storage-cleanout.jpg",            "caption": "Storage Room Cleanout",      "alt": "Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor" },
-    "spare-room":        { "webp": "lp-ba-spare-room.webp",        "jpg": "storage-room-ba.jpg",             "caption": "Spare Room Cleanout",        "alt": "Before and after: spare room buried in papers, boxes and furniture, cleared to an empty floor" }
+    "garage": {
+      "webp": "lp-ba-garage.webp",
+      "jpg": "garage-cleanout.jpg",
+      "caption": "Garage Cleanout",
+      "alt": "Before and after: cluttered garage cleared down to the bare floor"
+    },
+    "basement": {
+      "webp": "lp-ba-basement.webp",
+      "jpg": "basement-cleanout.jpg",
+      "caption": "Basement Cleanout",
+      "alt": "Before and after: unfinished basement packed with bins and clothes, then emptied"
+    },
+    "yard": {
+      "webp": "lp-ba-yard.webp",
+      "jpg": "ba-yard-junk-haul.jpg",
+      "caption": "Yard Junk Haul",
+      "alt": "Before and after: large pile of household junk hauled off a yard"
+    },
+    "hot-tub": {
+      "webp": "lp-ba-hot-tub.webp",
+      "jpg": "ba-hot-tub-removal.jpg",
+      "caption": "Hot Tub Removal",
+      "alt": "Before and after: hot tub removed from a backyard concrete pad"
+    },
+    "estate-living-room": {
+      "webp": "lp-ba-estate-living-room.webp",
+      "jpg": "estate-living-room-cleanout.jpg",
+      "caption": "Estate Cleanout",
+      "alt": "Before and after: estate living room cleared of furniture"
+    },
+    "patio": {
+      "webp": "lp-ba-patio.webp",
+      "jpg": "ba-patio-2.jpeg",
+      "caption": "Patio Clear-Out",
+      "alt": "Before and after: backyard patio cleared of furniture and cabinets"
+    },
+    "patio-stone": {
+      "webp": "lp-ba-patio-stone.webp",
+      "jpg": "ba-patio-1.jpeg",
+      "caption": "Patio Furniture Removal",
+      "alt": "Before and after: stone patio cleared of old furniture"
+    },
+    "swingset": {
+      "webp": "lp-ba-swingset.webp",
+      "jpg": "ba-yard-swingset.jpg",
+      "caption": "Swing Set Removal",
+      "alt": "Before and after: wooden swing set removed from a backyard"
+    },
+    "bedroom": {
+      "webp": "lp-ba-bedroom.webp",
+      "jpg": "ba-bedroom-furniture.jpg",
+      "caption": "Bedroom Furniture Removal",
+      "alt": "Before and after: bedroom cleared of a bed and nightstands"
+    },
+    "dresser": {
+      "webp": "lp-ba-dresser.webp",
+      "jpg": "ba-bedroom-dresser.jpg",
+      "caption": "Dresser Removal",
+      "alt": "Before and after: ornate dresser and mirror removed from a bedroom"
+    },
+    "storage-holiday": {
+      "webp": "lp-ba-storage-holiday.webp",
+      "jpg": "storage-cleanout.jpg",
+      "caption": "Storage Room Cleanout",
+      "alt": "Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor"
+    },
+    "spare-room": {
+      "webp": "lp-ba-spare-room.webp",
+      "jpg": "storage-room-ba.jpg",
+      "caption": "Spare Room Cleanout",
+      "alt": "Before and after: spare room buried in papers, boxes and furniture, cleared to an empty floor"
+    }
   },
-
   "hazmat": {
     "howard": {
       "q": "Do you take paint, chemicals or other hazardous materials?",
@@ -352,7 +550,6 @@
       "a": "We don't remove hazardous materials ourselves. Carroll County holds household hazardous waste collection events, usually in the spring and fall; check the <a href=\"https://www.carrollcountymd.gov/government/directory/public-works/office-of-recycling/\" target=\"_blank\" rel=\"noopener\">county's recycling office</a> for the next date. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
     }
   },
-
   "holiday": {
     "slug": "holiday-cleanouts",
     "title": "Holiday Cleanout Services | Howard County, MD | 410 Odd Jobs",
@@ -361,10 +558,22 @@
     "h1": "Holiday <em>Cleanouts</em>",
     "hero_sub": "Clear the garage, storage room or basement before guests arrive, or get the house back after the holidays. We haul the broken lights, worn-out decorations and everything else in the way.",
     "points": [
-      ["Before or after the holidays", "clear space before guests arrive, or reset the house once they've gone"],
-      ["We haul decorations too", "dead light strings, broken ornaments, old artificial trees and torn boxes"],
-      ["Out with the old", "we take away the couch, TV or mattress the new one replaced"],
-      ["Upfront volume pricing", "you pay for the space your items take in the truck, with zero hidden fees"]
+      [
+        "Before or after the holidays",
+        "clear space before guests arrive, or reset the house once they've gone"
+      ],
+      [
+        "We haul decorations too",
+        "dead light strings, broken ornaments, old artificial trees and torn boxes"
+      ],
+      [
+        "Out with the old",
+        "we take away the couch, TV or mattress the new one replaced"
+      ],
+      [
+        "Upfront volume pricing",
+        "you pay for the space your items take in the truck, with zero hidden fees"
+      ]
     ],
     "story_heading": "Sound Familiar?",
     "story": [
@@ -373,18 +582,45 @@
     ],
     "haul_heading": "What We Haul This Time of Year",
     "haul": [
-      ["Lights &amp; decorations", "Dead light strings, broken inflatables, cracked ornaments and worn-out decor"],
-      ["Old artificial trees", "Bent, broken or just replaced, along with their stands and boxes"],
-      ["Garage &amp; storage rooms", "The clutter blocking your decorations, your car or your guest space"],
-      ["Replaced furniture", "The couch, recliner, mattress or dining set that a new one just replaced"],
-      ["Electronics", "Old TVs, monitors and gadgets swapped out for new ones"],
-      ["Boxes &amp; packaging", "Piles of shipping boxes and packaging after the gifts are opened"]
+      [
+        "Lights &amp; decorations",
+        "Dead light strings, broken inflatables, cracked ornaments and worn-out decor"
+      ],
+      [
+        "Old artificial trees",
+        "Bent, broken or just replaced, along with their stands and boxes"
+      ],
+      [
+        "Garage &amp; storage rooms",
+        "The clutter blocking your decorations, your car or your guest space"
+      ],
+      [
+        "Replaced furniture",
+        "The couch, recliner, mattress or dining set that a new one just replaced"
+      ],
+      [
+        "Electronics",
+        "Old TVs, monitors and gadgets swapped out for new ones"
+      ],
+      [
+        "Boxes &amp; packaging",
+        "Piles of shipping boxes and packaging after the gifts are opened"
+      ]
     ],
     "timing_heading": "When to Book",
     "timing": [
-      ["Before guests arrive", "Clear the guest room, basement or garage so there's room for people and parking. The earlier you book, the more scheduling options you'll have."],
-      ["After the holidays", "Haul off the boxes, the replaced furniture and the decorations that didn't survive the season."],
-      ["The New Year reset", "Start the year with a garage you can park in and a storage room you can walk into."]
+      [
+        "Before guests arrive",
+        "Clear the guest room, basement or garage so there's room for people and parking. The earlier you book, the more scheduling options you'll have."
+      ],
+      [
+        "After the holidays",
+        "Haul off the boxes, the replaced furniture and the decorations that didn't survive the season."
+      ],
+      [
+        "The New Year reset",
+        "Start the year with a garage you can park in and a storage room you can walk into."
+      ]
     ],
     "faq": [
       {
@@ -410,14 +646,133 @@
         "pricing": true
       }
     ],
-    "photos": ["storage-holiday", "garage", "basement"],
-    "reviews": ["Laurita Clarke", "Yulan Wu", "Anastasia Brown"]
+    "photos": [
+      "storage-holiday",
+      "garage",
+      "basement"
+    ],
+    "reviews": [
+      "Laurita Clarke",
+      "Yulan Wu",
+      "Anastasia Brown"
+    ]
   },
-
   "hub": {
     "title": "Service Areas | Junk Removal in Howard County &amp; Nearby | 410 Odd Jobs",
     "meta": "410 Odd Jobs serves all of Howard County, MD, plus nearby Eldersburg and Sykesville: junk removal, moving and hauling, estate and holiday cleanouts. Call (443) 518-6074.",
     "intro": "We're based in Ellicott City and cover every community in Howard County, plus nearby towns across the Carroll County line. Pick your town below for local details, or just call: if you're close, we can probably help.",
-    "reviews": ["Deborah Wilkins", "Noah Terry", "Donna Bisesi"]
+    "reviews": [
+      "Deborah Wilkins",
+      "Noah Terry",
+      "Donna Bisesi"
+    ]
+  },
+  "faq_page": {
+    "title": "Junk Removal FAQ | Pricing, Same-Day Service & More | 410 Odd Jobs",
+    "meta": "Answers about 410 Odd Jobs junk removal in Howard County: pricing, same-day service, what we take, where it goes, moving help and estate cleanouts.",
+    "hero_sub": "Pricing, scheduling, what we take and where it goes. Straight answers before you book, and if yours isn't here, just call or text.",
+    "groups": [
+      {
+        "heading": "Pricing &amp; Booking",
+        "items": [
+          {
+            "shared": "pricing"
+          },
+          {
+            "q": "How do I get a quote?",
+            "a": "Call, text or fill out the quote form. The fastest way is to text a photo of the job to <a href=\"sms:+14435186074\" data-conversion=\"text\" data-call-location=\"faq\">(443) 518-6074</a>. During business hours we usually reply within the hour."
+          },
+          {
+            "shared": "same_day"
+          },
+          {
+            "q": "What are your hours?",
+            "a": "Monday through Saturday, 8am to 6pm."
+          },
+          {
+            "q": "Do I need to be home during the job?",
+            "a": "Not always. We've done jobs for customers who couldn't be there in person and kept them updated before, during and after. Tell us how we'll get access when you book."
+          },
+          {
+            "shared": "insured"
+          }
+        ]
+      },
+      {
+        "heading": "What We Take",
+        "items": [
+          {
+            "q": "What kinds of items do you remove?",
+            "a": "Furniture (sofas, mattresses, bed frames), appliances (fridges, stoves, washers), yard waste and debris, construction materials like wood and drywall, electronics and scrap metal, and hot tubs. We also clear out attics, basements, garages, sheds and storage units."
+          },
+          {
+            "q": "Can you get big furniture out of a tight space?",
+            "a": "Yes. When a piece won't fit through a doorway or stairwell, we take it apart rather than force it, and we're careful with walls and floors on the way out."
+          },
+          {
+            "hazmat": true
+          },
+          {
+            "shared": "where_it_goes"
+          }
+        ]
+      },
+      {
+        "heading": "Moving, Estates &amp; Holidays",
+        "items": [
+          {
+            "q": "Do you do moves too, or just junk removal?",
+            "a": "Both. We do local residential moves, single heavy items, furniture delivery and loading help, including loading PODS and other moving containers."
+          },
+          {
+            "q": "Can you help clear out a parent's or loved one's home?",
+            "a": "Yes. Estate cleanouts are work we do often. We can go room by room and handle everything you don't want to keep, and you don't need to sort it all before we arrive."
+          },
+          {
+            "q": "Do you do holiday cleanouts?",
+            "a": "Yes. We clear garages and storage rooms before guests arrive, and haul away broken lights, old artificial trees and the furniture new gifts replaced. See <a href=\"/holiday-cleanouts/\">holiday cleanouts</a>."
+          }
+        ]
+      },
+      {
+        "heading": "Where We Work",
+        "items": [
+          {
+            "q": "What areas do you serve?",
+            "a": "All of Howard County, including Ellicott City, Columbia, Clarksville, Marriottsville, Glenelg and West Friendship, plus nearby Eldersburg and Sykesville. <a href=\"/service-areas/\">See every area we serve</a>."
+          },
+          {
+            "q": "I'm not on your list. Can you still help?",
+            "a": "Maybe. Give us a call at <a href=\"tel:4435186074\" data-conversion=\"call\" data-call-location=\"faq\">(443) 518-6074</a> and we'll let you know."
+          }
+        ]
+      }
+    ],
+    "hazmat": {
+      "q": "Do you take paint, chemicals or other hazardous materials?",
+      "a": "We don't remove hazardous materials ourselves. Howard County runs a household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season (<a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county HHW page</a>), and Carroll County holds collection events, usually in spring and fall. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
+    },
+    "reviews": [
+      "Jenna Milito",
+      "Scott White",
+      "Deborah Wilkins"
+    ]
+  },
+  "work_page": {
+    "title": "Our Work | Junk Removal Before &amp; After Photos | 410 Odd Jobs",
+    "meta": "Before and after photos of real 410 Odd Jobs cleanouts in and around Howard County: garages, basements, estates, yards and hot tubs, plus our crew at work.",
+    "hero_sub": "Real before and after photos from our jobs: garages, basements, estates, yards and hot tubs, plus the crew who does the lifting.",
+    "extra_ba": [
+      {
+        "src": "storage-cleanout.jpg",
+        "label": "Storage Room Cleanout",
+        "alt": "Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor"
+      }
+    ],
+    "reviews": [
+      "Engi AbuHaraz",
+      "Laura Rosenberg",
+      "Lina Z"
+    ]
   }
 }

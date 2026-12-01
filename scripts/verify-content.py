@@ -269,7 +269,9 @@ def check_orientation(index_html):
 
 def generated_pages():
     pages = [os.path.join(ROOT, "service-areas", "index.html"),
-             os.path.join(ROOT, "holiday-cleanouts", "index.html")]
+             os.path.join(ROOT, "holiday-cleanouts", "index.html"),
+             os.path.join(ROOT, "faq", "index.html"),
+             os.path.join(ROOT, "our-work", "index.html")]
     area_dir = os.path.join(ROOT, "service-areas")
     if os.path.isdir(area_dir):
         for slug in sorted(os.listdir(area_dir)):

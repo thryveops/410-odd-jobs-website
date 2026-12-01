@@ -88,6 +88,29 @@
     });
   }
 
+  // ─── Photo viewer (/our-work/) ───────────────────────────────────
+  // Each thumbnail is a plain link to the full photo, so it still works
+  // without JS; with it, the photo opens in a dialog instead.
+  var box = document.querySelector('.lightbox');
+  if (box && typeof box.showModal === 'function') {
+    var boxImg = box.querySelector('img');
+    var boxCap = box.querySelector('.lightbox-caption');
+    document.querySelectorAll('.gal-link').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        var thumb = link.querySelector('img');
+        boxImg.src = link.getAttribute('href');
+        boxImg.alt = thumb ? thumb.alt : '';
+        boxCap.textContent = link.getAttribute('data-caption') || '';
+        box.showModal();
+      });
+    });
+    // Clicking the dark backdrop (outside the photo) closes it.
+    box.addEventListener('click', function (event) {
+      if (event.target === box) box.close();
+    });
+  }
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

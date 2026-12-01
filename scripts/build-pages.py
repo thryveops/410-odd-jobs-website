@@ -5,6 +5,8 @@ Writes:
     service-areas/index.html               hub listing every town
     service-areas/<slug>/index.html        one page per town in pages.json
     holiday-cleanouts/index.html           seasonal service page
+    faq/index.html                         full FAQ
+    our-work/index.html                    photo gallery, read from the homepage
 
 The HTML is generated: edit data/pages.json (content), assets/css/pages.css
 (styling) or this file (structure), then rebuild. Hand edits to the output
@@ -168,10 +170,11 @@ def head(title, meta, path, schema):
 NAV = [
     ("Home", "/"),
     ("Services", "/#services"),
+    ("Our Work", "/our-work/"),
     ("Holiday Cleanouts", "/holiday-cleanouts/"),
     ("Service Areas", "/service-areas/"),
     ("Reviews", "/reviews.html"),
-    ("FAQ", "#faq"),
+    ("FAQ", "/faq/"),
     ("Contact", "#quote"),
 ]
 
@@ -528,7 +531,9 @@ def footer(towns):
           <li><a href="/#services">Moving &amp; Hauling</a></li>
           <li><a href="/#services">Estate Cleanouts</a></li>
           <li><a href="/holiday-cleanouts/">Holiday Cleanouts</a></li>
+          <li><a href="/our-work/">Our Work</a></li>
           <li><a href="/reviews.html">Customer Reviews</a></li>
+          <li><a href="/faq/">FAQ</a></li>
         </ul>
       </div>
       <div>
@@ -890,12 +895,162 @@ def build_hub(data, reviews, total):
     return path, out
 
 
+STANDARD_POINTS = [
+    ("Same-day &amp; next-day service", "depending on team availability"),
+    ("Upfront volume pricing", "you pay for the space your items take in our truck, with zero hidden fees"),
+    ("We do all the lifting", "furniture, appliances, garages, basements, estate cleanouts"),
+    ("Owner-led, locally operated", "based in Ellicott City, not a national franchise"),
+]
+
+
+def build_faq(data, reviews, total):
+    page = data["faq_page"]
+    path = "/faq/"
+    crumbs = [("Home", "/"), ("FAQ", path)]
+    shared = data["shared"]["faq"]
+    groups = []
+    for group in page["groups"]:
+        items = []
+        for item in group["items"]:
+            if "shared" in item:
+                items.append(shared[item["shared"]])
+            elif item.get("hazmat"):
+                items.append(page["hazmat"])
+            else:
+                items.append(item)
+        blocks = "".join(f"""
+      <details>
+        <summary>{i['q']}</summary>
+        <div class="faq-a">{i['a']}</div>
+      </details>""" for i in items)
+        groups.append(f"""
+    <h2 class="faq-group">{group['heading']}</h2>
+    <div class="faq-list">{blocks}
+    </div>""")
+    body = f"""
+<section class="section" id="faq">
+  <div class="container">
+    <span class="section-label">Common Questions</span>
+    <h2 class="section-title">Everything You Need to Know</h2>
+    <p class="section-sub">Don't see your question? Call or text <a href="tel:4435186074" data-conversion="call" data-call-location="faq-intro" style="color:var(--red-light);">(443) 518-6074</a>.</p>
+    {''.join(groups)}
+  </div>
+</section>
+"""
+    schema = {"@context": "https://schema.org", "@graph": [breadcrumb_schema(crumbs)]}
+    out = (
+        head(strip_tags(page["title"]), page["meta"], path, schema)
+        + header(path)
+        + breadcrumb(crumbs)
+        + hero("Frequently Asked Questions", "Junk Removal <em>FAQ</em>", page["hero_sub"],
+               STANDARD_POINTS, total, "FAQ")
+        + body
+        + reviews_section(page["reviews"], reviews)
+        + cta_band("Still Have a Question?", "Call or text us. You'll talk to the people who do the work.")
+        + footer(data["towns"])
+    )
+    return path, out
+
+
+def homepage_gallery():
+    """The homepage's two gallery panels, so this page shows exactly the
+    photos and human-checked captions the homepage does."""
+    src = (ROOT / "index.html").read_text(encoding="utf-8")
+
+    def panel(panel_id, stop):
+        block = src.split(f'id="{panel_id}"')[1].split(stop)[0]
+        items = []
+        for chunk in block.split('<div class="gallery-item')[1:]:
+            img = re.search(r'<img src="assets/images/([^"]+)"[^>]*alt="([^"]*)"', chunk)
+            label = re.search(r'<div class="gallery-label">([^<]*)</div>', chunk)
+            items.append({
+                "src": img.group(1),
+                "alt": html.unescape(img.group(2)),
+                "label": label.group(1),
+                "focal_bottom": "focal-bottom" in chunk.split(">", 1)[0],
+            })
+        return items
+
+    return panel("panel-team", 'id="panel-ba"'), panel("panel-ba", "<!-- ABOUT -->")
+
+
+def gallery_grid(items, kind):
+    figs = []
+    for it in items:
+        stem = pathlib.Path(it["src"]).stem
+        thumb = f"gal-{stem}.webp"
+        if not (ROOT / "assets" / "images" / thumb).exists():
+            sys.exit(f"build-pages: missing thumbnail assets/images/{thumb}; make it with "
+                     f"cwebp -q 74 -metadata none -resize 600 0 {it['src']} -o {thumb}")
+        tags = ('<span class="ba-tag ba-tag-before">Before</span>'
+                '<span class="ba-tag ba-tag-after">After</span>') if kind == "ba" else ""
+        focal = " focal-bottom" if it.get("focal_bottom") else ""
+        figs.append(f"""
+      <figure class="gal-item gal-{kind}{focal}">
+        <a href="/assets/images/{it['src']}" class="gal-link" data-caption="{esc(it['label'])}">
+          <img src="/assets/images/{thumb}" alt="{esc(it['alt'])}" loading="lazy" decoding="async">{tags}
+        </a>
+        <figcaption>{it['label']}</figcaption>
+      </figure>""")
+    return "".join(figs)
+
+
+def build_work(data, reviews, total):
+    page = data["work_page"]
+    path = "/our-work/"
+    crumbs = [("Home", "/"), ("Our Work", path)]
+    team, ba = homepage_gallery()
+    seen = {b["src"] for b in ba}
+    ba = ba + [e for e in page["extra_ba"] if e["src"] not in seen]
+    body = f"""
+<section class="section" id="before-after">
+  <div class="container">
+    <span class="section-label">Real Jobs</span>
+    <h2 class="section-title">Before &amp; After</h2>
+    <p class="section-sub">Tap any photo to see it full size.</p>
+    <div class="gal-grid gal-grid-ba">{gallery_grid(ba, "ba")}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="crew">
+  <div class="container">
+    <span class="section-label">Owner-Led</span>
+    <h2 class="section-title">The Crew at Work</h2>
+    <p class="section-sub">Ahmad and the 410 Odd Jobs team on the job.</p>
+    <div class="gal-grid">{gallery_grid(team, "team")}
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <form method="dialog"><button class="lightbox-close" aria-label="Close photo">×</button></form>
+  <img alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+"""
+    schema = {"@context": "https://schema.org", "@graph": [breadcrumb_schema(crumbs)]}
+    out = (
+        head(strip_tags(page["title"]), page["meta"], path, schema)
+        + header(path)
+        + breadcrumb(crumbs)
+        + hero("Real Work, Real Results", "<em>Our Work</em>", page["hero_sub"],
+               STANDARD_POINTS, total, "Our Work")
+        + body
+        + reviews_section(page["reviews"], reviews)
+        + cta_band("Want Results Like These?", "Text a photo of your job and we'll send you a price.")
+        + footer(data["towns"])
+    )
+    return path, out
+
+
 # ─── Main ─────────────────────────────────────────────────────────────────
 
 def build_all():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     reviews, total = load_reviews()
-    pages = [build_hub(data, reviews, total), build_holiday(data, reviews, total)]
+    pages = [build_hub(data, reviews, total), build_holiday(data, reviews, total),
+             build_faq(data, reviews, total), build_work(data, reviews, total)]
     pages += [build_town(t, data, reviews, total) for t in data["towns"]]
     # The reviews section links "Read all N reviews"; fill in the real count.
     return [(p, html_.replace("{TOTAL}", str(total))) for p, html_ in pages], total
