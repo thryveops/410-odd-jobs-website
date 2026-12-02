@@ -281,6 +281,13 @@ def generated_pages():
     return [p for p in pages if os.path.exists(p)]
 
 
+def held_back_slugs():
+    """Town slugs that data/pages.json keeps out of search for now."""
+    with open(os.path.join(ROOT, "data", "pages.json"), encoding="utf-8") as fh:
+        towns = json.load(fh)["towns"]
+    return {t["slug"] for t in towns if not t.get("publish", False)}
+
+
 def check_generated(reviews_html):
     """The town and holiday pages built by scripts/build-pages.py."""
     pages = generated_pages()
@@ -288,7 +295,9 @@ def check_generated(reviews_html):
         return
     total = len(review_cards(reviews_html))
     sitemap = read(os.path.join(ROOT, "sitemap.xml"))
+    held = held_back_slugs()
     titles, metas = Counter(), Counter()
+    linkable = set()
 
     for path in pages:
         rel = os.path.relpath(path, ROOT)
@@ -311,8 +320,22 @@ def check_generated(reviews_html):
             if quote not in reviews_html:
                 fail(f"{rel}: quoted review not found verbatim in reviews.html: {quote[:50]!r}...")
 
-        if f"https://410oddjobs.com{url}" not in sitemap:
-            fail(f"{rel}: {url} is missing from sitemap.xml")
+        slug = os.path.basename(os.path.dirname(rel))
+        in_sitemap = f"https://410oddjobs.com{url}" in sitemap
+        noindexed = 'name="robots" content="noindex' in html
+        if slug in held:
+            # Held back: no sitemap entry, and a noindex tag so that deploying
+            # the file cannot get it indexed ahead of its batch.
+            if in_sitemap:
+                fail(f"{rel}: held back by pages.json but still in sitemap.xml")
+            if not noindexed:
+                fail(f"{rel}: held back by pages.json but has no noindex tag")
+        else:
+            if not in_sitemap:
+                fail(f"{rel}: {url} is missing from sitemap.xml")
+            if noindexed:
+                fail(f"{rel}: published but carries a noindex tag")
+        linkable |= {ref for ref in re.findall(r'href="(/service-areas/[^"#?]+/)', html)}
 
         title = re.search(r"<title>(.*?)</title>", html)
         meta = re.search(r'<meta name="description" content="([^"]*)"', html)
@@ -328,7 +351,19 @@ def check_generated(reviews_html):
             elif count > 1:
                 fail(f"{count} generated pages share the same {label}: {value[:60]!r}")
 
-    notes.append(f"{len(pages)} generated pages: counts, links, reviews and sitemap ok")
+    for ref in sorted(linkable):
+        if os.path.basename(ref.rstrip("/")) in held:
+            fail(f"a generated page links to held-back town page {ref}")
+
+    index = read(os.path.join(ROOT, "index.html"))
+    for ref in sorted(set(re.findall(r'href="(/service-areas/[^"#?]+/)', index))):
+        if os.path.basename(ref.rstrip("/")) in held:
+            fail(f"index.html links to held-back town page {ref}")
+
+    live = len(pages) - sum(1 for p in pages
+                            if os.path.basename(os.path.dirname(p)) in held)
+    notes.append(f"{len(pages)} generated pages ({live} live, {len(held)} held back): "
+                 "counts, links, reviews and sitemap ok")
 
 
 def main():
