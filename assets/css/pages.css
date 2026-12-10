@@ -310,7 +310,7 @@ body {
 /* ─── STICKY MOBILE BAR ──────────────────────────────── */
 .sticky-bar {
   display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1.3fr;
   box-shadow: 0 -6px 24px oklch(0% 0 0 / 0.45);
 }
 .sticky-bar a {
@@ -320,6 +320,7 @@ body {
   letter-spacing: 0.05em; text-transform: uppercase;
 }
 .sticky-bar .sticky-call { background: var(--red); }
+.sticky-bar .sticky-text { background: var(--black-3); }
 .sticky-bar .sticky-quote { background: var(--blue); }
 
 @media (max-width: 900px) {

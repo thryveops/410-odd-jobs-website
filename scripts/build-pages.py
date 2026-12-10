@@ -623,7 +623,8 @@ def footer(all_towns):
 </footer>
 
 <nav class="sticky-bar" aria-label="Quick contact">
-  <a href="tel:4435186074" class="sticky-call" data-conversion="call" data-call-location="sticky">Call Now</a>
+  <a href="tel:4435186074" class="sticky-call" data-conversion="call" data-call-location="sticky">Call</a>
+  <a href="sms:+14435186074" class="sticky-text" data-conversion="text" data-call-location="sticky">Text</a>
   <a href="#quote" class="sticky-quote">Get a Quote</a>
 </nav>
 
