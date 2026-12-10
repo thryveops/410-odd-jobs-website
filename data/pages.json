@@ -1,0 +1,1053 @@
+{
+  "_readme": [
+    "Source content for the generated SEO pages. Edit here, then run:",
+    "    python3 scripts/build-pages.py",
+    "which rewrites /service-areas/, /service-areas/<slug>/ and /holiday-cleanouts/.",
+    "Never hand-edit the generated HTML: the next build overwrites it.",
+    "",
+    "Each town carries \"publish\". A town is only linked from the homepage, the",
+    "hub, the nearby chips and sitemap.xml when it is true. A town that is false",
+    "is still built, so it can be previewed, but it gets a noindex tag and no",
+    "links, so Google never sees it. A town with no \"publish\" key is held back.",
+    "Patrick asked for three towns at a time, so flip the next batch to true",
+    "once its copy is rewritten, then rebuild and add the URLs to sitemap.xml.",
+    "",
+    "A rewritten town lists its sections under \"blocks\", in page order, so each",
+    "town can have its own layout. Block types: prose (heading, body, optional",
+    "subs of h3 + body, optional outro), cards (heading, optional intro, items",
+    "of h3 + text, optional outro), photos (heading), faq (heading, items),",
+    "reviews, nearby (heading, text: live town names in it link automatically),",
+    "cta (heading, sub). Hero bullets go in \"points\": [bold, rest] or a string.",
+    "A town without \"blocks\" uses the original shared template instead.",
+    "",
+    "Reviews are listed by reviewer name and pulled VERBATIM from reviews.html at",
+    "build time, so quoted text can never drift from the real review. A name that",
+    "is not in reviews.html fails the build.",
+    "",
+    "Photos are before/after composites (9:16) from assets/images. Captions say",
+    "what the job was, never where it was: we do not know which town each photo",
+    "was taken in, so no caption may imply it.",
+    "",
+    "Facts about towns and county facilities were checked against county sites",
+    "and other public sources in Dec 2026. Anything Ahmad must confirm about how",
+    "he operates is listed in the client review email, not asserted here as fact",
+    "without his sign-off."
+  ],
+  "shared": {
+    "phone_display": "(443) 518-6074",
+    "phone_tel": "4435186074",
+    "phone_sms": "+14435186074",
+    "hours": "Mon–Sat, 8am–6pm",
+    "faq": {
+      "pricing": {
+        "q": "How much does junk removal cost?",
+        "a": "Pricing is mainly based on how much space your items take up in our truck, so you only pay for the volume you actually need hauled. Depending on the job, a flat or hourly rate may apply instead. Either way you get the price before we start, with no hidden fees. The fastest way to get a number is to text a photo of the job to <a href=\"sms:+14435186074\" data-conversion=\"text\" data-call-location=\"faq\">(443) 518-6074</a>."
+      },
+      "same_day": {
+        "q": "Do you offer same-day service?",
+        "a": "Yes, depending on team availability, and an additional charge may apply. Next-day is often easier to fit in. Call or text <a href=\"tel:4435186074\" data-conversion=\"call\" data-call-location=\"faq\">(443) 518-6074</a> to check today's schedule."
+      },
+      "insured": {
+        "q": "Are you insured?",
+        "a": "Yes. 410 Odd Jobs LLC is fully insured, so your home, driveway and belongings are protected while we work."
+      },
+      "where_it_goes": {
+        "q": "Where does the junk go?",
+        "a": "Items in good condition are often donated to local charities, and we recycle as much as we can. The landfill is the last stop, not the first."
+      }
+    }
+  },
+  "towns": [
+    {
+      "slug": "ellicott-city-md",
+      "name": "Ellicott City",
+      "publish": true,
+      "county": "Howard County",
+      "county_group": "howard",
+      "title": "Junk Removal in Ellicott City, MD | 410 Odd Jobs LLC",
+      "meta": "Owner-led junk removal in Ellicott City, MD, from historic Main Street homes to newer subdivisions. Furniture, garages, basements and estate cleanouts. Call (443) 518-6074.",
+      "eyebrow": "Ellicott City, MD · Our Home Base",
+      "hero_sub": "Junk removal in Ellicott City, MD is what we do closest to home, since 410 Odd Jobs is based right here. From older homes near historic Main Street to newer neighborhoods west of Route 29, we haul furniture, appliances, garage and basement clutter, and whole-house cleanouts.",
+      "points": [
+        [
+          "Based in Ellicott City",
+          "when you call, you talk to the people who show up"
+        ],
+        [
+          "Older-home experience",
+          "steep steps, narrow stairwells and tight street parking"
+        ],
+        "Upfront volume pricing with no hidden fees",
+        "Downsizing and estate cleanouts handled with care"
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "heading": "Ellicott City Junk Removal, From Main Street to the Western Neighborhoods",
+          "body": [
+            "Ellicott City is the Howard County seat and one of the most varied places we work. Two homes a few miles apart can call for completely different junk removal plans."
+          ],
+          "subs": [
+            {
+              "h3": "Junk Removal Near Historic Main Street",
+              "body": [
+                "The historic district has steep streets, stone and frame homes with narrow stairs, and very little room for a truck. Some homeowners there are also still clearing out basements and storage after the 2016 and 2018 floods. We ask about parking, steps and access when you book, and a quick photo of the street helps us plan."
+              ]
+            },
+            {
+              "h3": "Garage and Basement Cleanouts in Newer Ellicott City Subdivisions",
+              "body": [
+                "Farther out, the challenge is volume: two-car garages that haven't seen the floor in years, finished basements and bonus rooms full of furniture nobody uses. Our crew loads everything, and you only pay for the truck space it takes."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "heading": "Downsizing and Estate Cleanouts in Ellicott City",
+          "body": [
+            "A lot of our Ellicott City junk removal work comes from families helping a parent downsize, move into a senior or active living community, or settle an estate. We clear out what isn't making the move, haul it away, and can move what is. Usable items are donated, and we work at the family's pace.",
+            "We also help landlords clear rentals between tenants and homeowners finally tackling the attic before a sale."
+          ]
+        },
+        {
+          "type": "photos",
+          "heading": "Recent Ellicott City Junk Removal Jobs"
+        },
+        {
+          "type": "cards",
+          "heading": "Services We Offer With Junk Removal in Ellicott City",
+          "items": [
+            {
+              "h3": "Furniture, Appliance and Attic Clear-Outs",
+              "text": "Couches, mattresses, appliances, old electronics, and the attic or basement clear-out you've been putting off."
+            },
+            {
+              "h3": "Moving and Hauling in Older Homes",
+              "text": "Local moves, single heavy items and loading help, including tight stairwells in older Ellicott City houses."
+            },
+            {
+              "h3": "Ellicott City Estate Cleanouts",
+              "text": "Full-house cleanouts for downsizing or settling a loved one's estate, handled respectfully."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "heading": "Ellicott City Junk Removal Questions",
+          "items": [
+            {
+              "q": "Are you actually local to Ellicott City?",
+              "a": "Yes. 410 Odd Jobs is based in Ellicott City and owner-led, not a national franchise."
+            },
+            {
+              "q": "My house is near Main Street and parking is tight. Can you still do the job?",
+              "a": "Usually, yes. Tell us about parking, steps and access when you book, and we'll plan where the truck goes before we arrive."
+            },
+            {
+              "q": "Can you help a parent move into a senior living community and clear the old house?",
+              "a": "Yes. We can move what's going to the new place, clear out what isn't, and haul it away in the same project."
+            },
+            {
+              "q": "How is junk removal in Ellicott City priced?",
+              "a": "Mainly by how much space your items take in our truck. A flat or hourly rate may apply on some jobs. You always get the price before we start, and texting a photo to <a href=\"sms:+14435186074\" data-conversion=\"text\" data-call-location=\"faq\">(443) 518-6074</a> is the fastest way to get it."
+            },
+            {
+              "q": "Do you take paint and chemicals?",
+              "a": "We don't remove hazardous materials. Howard County runs a household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season; check the <a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county's website</a> for current dates. We'll clear out everything else."
+            }
+          ]
+        },
+        {
+          "type": "reviews"
+        },
+        {
+          "type": "nearby",
+          "heading": "Junk Removal Near Ellicott City",
+          "text": "From our Ellicott City base we also cover Columbia, Elkridge, Marriottsville, Woodstock, Clarksville and Glenelg."
+        },
+        {
+          "type": "cta",
+          "heading": "Book Junk Removal in Ellicott City",
+          "sub": "Call, text a photo, or request a free quote for junk removal in Ellicott City, MD. You'll get a price before we start."
+        }
+      ],
+      "photos": [
+        "spare-room",
+        "dresser",
+        "basement"
+      ],
+      "reviews": [
+        "Todd Edwards",
+        "Jenna Milito",
+        "Gregory Sinon"
+      ]
+    },
+    {
+      "slug": "columbia-md",
+      "name": "Columbia",
+      "publish": true,
+      "county": "Howard County",
+      "county_group": "howard",
+      "title": "Junk Removal in Columbia, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal in Columbia, MD for apartments, townhouses and single-family homes in all ten villages. Upfront volume pricing, insured crew. Call (443) 518-6074.",
+      "eyebrow": "Columbia, MD · All Ten Villages",
+      "hero_sub": "410 Odd Jobs provides junk removal in Columbia, MD for apartments, townhouses and single-family homes in every village, from Wilde Lake to River Hill. Furniture, appliances, move-out leftovers, garage clear-outs and full estate cleanouts: point at it and our crew carries it out.",
+      "points": [
+        [
+          "Apartment and townhouse move-outs",
+          "stairs, hallways and parking lots are part of the plan"
+        ],
+        [
+          "Upfront volume pricing",
+          "you pay for the space your items take in the truck, with no hidden fees"
+        ],
+        "Same-day or next-day when the schedule allows",
+        "Owner-led crew based next door in Ellicott City"
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "heading": "How Columbia Junk Removal Changes From Village to Village",
+          "body": [
+            "Columbia was planned by James Rouse and founded in 1967 as a set of villages: Dorsey's Search, Harper's Choice, Hickory Ridge, King's Contrivance, Long Reach, Oakland Mills, Owen Brown, River Hill, Wilde Lake and Town Center. Each one mixes apartments, townhouse courts and single-family streets, so junk removal in Columbia rarely looks the same twice. We plan each job around the type of home, not just the address."
+          ],
+          "subs": [
+            {
+              "h3": "Apartment and Condo Junk Removal in Columbia",
+              "body": [
+                "Apartment jobs usually mean elevators or stairwells, a shared parking lot instead of a driveway, and a move-out date you can't miss. We figure out where the truck can stop, take apart furniture that won't fit through a door, and clear the unit so you can turn in your keys."
+              ]
+            },
+            {
+              "h3": "Townhouse Cleanouts in Columbia's Townhouse Courts",
+              "body": [
+                "Townhouses stack their storage: a basement, a narrow staircase and sometimes a single-car garage packed to the door. We carry items up and out without scuffing the walls, and we'll ask about parking in your court before we arrive."
+              ]
+            },
+            {
+              "h3": "Garage and Basement Junk Removal for Columbia Single-Family Homes",
+              "body": [
+                "In the single-family neighborhoods of villages like River Hill and Hickory Ridge, the job is usually the garage, the basement or the spare room that quietly became storage. Our Columbia junk removal crew loads it all and leaves the space swept."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "heading": "Before You Remove a Shed or Play Set in Columbia",
+          "body": [
+            "Columbia's villages each review exterior changes to homes, separately from Howard County permits. If you want a shed, deck or swing set taken down, check your village's architectural guidelines or call the village office first. Clearing out what's inside a shed or garage is simply junk removal, and no approval is needed for that."
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "What Our Columbia Junk Removal Crew Hauls",
+          "items": [
+            {
+              "h3": "Furniture and Mattresses",
+              "text": "Couches, sectionals, mattresses, box springs, dressers and dining sets, including pieces that have to come down apartment stairs."
+            },
+            {
+              "h3": "Appliances and Electronics",
+              "text": "Refrigerators, washers, dryers, TVs and old computers, recycled where possible."
+            },
+            {
+              "h3": "Move-Out and Moving Help",
+              "text": "Leftover furniture and boxes after a move, plus loading help for PODS and moving containers."
+            },
+            {
+              "h3": "Estate Cleanouts",
+              "text": "Full-home estate cleanouts and downsizing help, handled carefully and at your pace."
+            }
+          ]
+        },
+        {
+          "type": "photos",
+          "heading": "Recent Junk Removal Jobs Near Columbia"
+        },
+        {
+          "type": "faq",
+          "heading": "Junk Removal in Columbia, MD: FAQ",
+          "items": [
+            {
+              "q": "How much does junk removal in Columbia cost for an apartment move-out?",
+              "a": "Pricing is mainly based on how much space your items take in our truck, so a few pieces of furniture cost far less than a full unit. A flat or hourly rate may apply on some jobs. Either way, you get the price before we start. Text a photo to <a href=\"sms:+14435186074\" data-conversion=\"text\" data-call-location=\"faq\">(443) 518-6074</a> for the fastest number."
+            },
+            {
+              "q": "Do you cover every Columbia village?",
+              "a": "Yes. We handle junk removal in all ten villages, including Town Center. Just give us your address when you book."
+            },
+            {
+              "q": "Can you clear my apartment the same day I move out?",
+              "a": "Often, yes, depending on availability, and an additional charge may apply for same-day service. Book as soon as you know your move-out date so we can hold a time."
+            },
+            {
+              "q": "My townhouse court has limited parking. Is that a problem?",
+              "a": "Usually not. Tell us about parking when you book, and send a photo if you can. We'll plan where the truck goes before we get there."
+            },
+            {
+              "q": "Do I need village approval to take down a shed?",
+              "a": "Possibly. Check your village's architectural guidelines before removing an outdoor structure. Emptying the shed itself doesn't need approval."
+            },
+            {
+              "q": "Where does the junk from Columbia jobs go?",
+              "a": "Items in good condition are often donated to local charities, we recycle what we can, and the landfill comes last."
+            }
+          ]
+        },
+        {
+          "type": "reviews"
+        },
+        {
+          "type": "nearby",
+          "heading": "Junk Removal Near Columbia, MD",
+          "text": "Besides Columbia, our crew handles junk removal in the communities around it, including Ellicott City, Clarksville, Fulton, Savage, Jessup and Elkridge."
+        },
+        {
+          "type": "cta",
+          "heading": "Schedule Junk Removal in Columbia",
+          "sub": "Call, text a photo, or request a free quote for junk removal in Columbia, MD. You'll get a price before we start."
+        }
+      ],
+      "photos": [
+        "bedroom",
+        "garage",
+        "patio"
+      ],
+      "reviews": [
+        "Logan Edwards",
+        "Brian Auth",
+        "Sean McKenzie"
+      ]
+    },
+    {
+      "slug": "marriottsville-md",
+      "name": "Marriottsville",
+      "publish": true,
+      "county": "Howard, Carroll & Baltimore Counties",
+      "county_group": "howard",
+      "title": "Junk Removal in Marriottsville, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal in Marriottsville, MD (21104) for sheds, outbuildings, garages, yard debris and estate cleanouts in Howard, Carroll and Baltimore counties. Call (443) 518-6074.",
+      "eyebrow": "Marriottsville, MD · ZIP 21104",
+      "hero_sub": "Our junk removal in Marriottsville, MD covers the whole 21104 ZIP code, whether your address falls in Howard, Carroll or Baltimore County. Sheds, detached garages, outbuildings, yard debris and full-property cleanouts are everyday work for our crew out here.",
+      "points": [
+        [
+          "Every side of the county line",
+          "one call covers all of Marriottsville"
+        ],
+        [
+          "Larger properties welcome",
+          "long driveways, gates and outbuildings"
+        ],
+        [
+          "Yard items too",
+          "swing sets, hot tubs, lumber and brush"
+        ],
+        "Upfront volume pricing with no hidden fees"
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "heading": "Marriottsville Junk Removal Across Three Counties",
+          "body": [
+            "Marriottsville is unusual: the community and its 21104 ZIP code stretch across Howard, Carroll and Baltimore counties. That matters if you plan to haul junk yourself, because each county's landfill only accepts its own residents. When you hire us for junk removal in Marriottsville, the county line isn't your problem. We cover all of it."
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Shed, Outbuilding and Yard Junk Removal in Marriottsville",
+          "intro": "Properties here tend to be larger, and the junk follows. Common Marriottsville junk removal jobs include:",
+          "items": [
+            {
+              "h3": "Sheds and Detached Garages",
+              "text": "Years of tools, lumber, old equipment and storage bins cleared out so the building is usable again."
+            },
+            {
+              "h3": "Hot Tubs, Swing Sets and Play Sets",
+              "text": "Large outdoor items taken apart and hauled away. Tell us about the size and access when you book."
+            },
+            {
+              "h3": "Yard Debris and Brush",
+              "text": "Brush piles, old fencing and leftover building materials from projects around the property."
+            },
+            {
+              "h3": "Whole-Property Estate Cleanouts",
+              "text": "The house, garage and every outbuilding cleared in one coordinated project, done with care for the family."
+            }
+          ],
+          "outro": "Let us know about gates, long driveways or soft ground, and text a photo if you can. We'll plan the truck's approach before we arrive."
+        },
+        {
+          "type": "prose",
+          "heading": "Alpha Ridge Landfill or Hiring a Marriottsville Junk Removal Crew?",
+          "body": [
+            "Howard County's <a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a> sits right on Marriottsville Road, and Howard County residents with a truck can self-haul with proof of residency. It's a real option for a small load. Most people call us when the job means heavy lifting, several trips, or sorting by drop-off area. We load it, haul it and donate what's still usable, and you keep your Saturday."
+          ]
+        },
+        {
+          "type": "photos",
+          "heading": "Recent Junk Removal Jobs Near Marriottsville"
+        },
+        {
+          "type": "faq",
+          "heading": "Common Questions About Junk Removal in Marriottsville",
+          "items": [
+            {
+              "q": "I'm on the Carroll County or Baltimore County side. Do you still come out?",
+              "a": "Yes. We serve all of Marriottsville no matter which county your address is in."
+            },
+            {
+              "q": "Can you get a truck back to a shed at the far end of my property?",
+              "a": "Usually, yes. Tell us about the driveway, gates and ground conditions when you book, and we'll plan the route."
+            },
+            {
+              "q": "Will you take down a hot tub or swing set?",
+              "a": "Yes. We take apart and remove hot tubs, swing sets and play sets. A photo helps us quote the job accurately."
+            },
+            {
+              "q": "How is a Marriottsville cleanout priced?",
+              "a": "Mainly by how much space your items take in our truck, so a full outbuilding costs more than a single load. A flat or hourly rate may apply on some jobs. You always get the price before we start."
+            },
+            {
+              "q": "What about paint, fuel and chemicals from the shed?",
+              "a": "We don't haul hazardous materials. Howard County residents can use the <a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">household hazardous waste drop-off</a> at Alpha Ridge Landfill on Saturdays during the season; residents of the other counties should check their own county's program. We'll clear out everything else."
+            }
+          ]
+        },
+        {
+          "type": "reviews"
+        },
+        {
+          "type": "nearby",
+          "heading": "Junk Removal Near Marriottsville",
+          "text": "Our crew also handles junk removal in nearby Woodstock, Ellicott City, West Friendship, Glenwood and Glenelg."
+        },
+        {
+          "type": "cta",
+          "heading": "Get a Price on Junk Removal in Marriottsville",
+          "sub": "Call, text a photo, or request a free quote for junk removal in Marriottsville, MD. You'll get a price before we start."
+        }
+      ],
+      "photos": [
+        "hot-tub",
+        "swingset",
+        "yard"
+      ],
+      "reviews": [
+        "William",
+        "Kelley Marianetti",
+        "Cynthia Graham"
+      ]
+    },
+    {
+      "slug": "glenelg-md",
+      "name": "Glenelg",
+      "publish": false,
+      "county": "Howard County",
+      "county_group": "howard",
+      "title": "Junk Removal in Glenelg, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal, yard debris hauling and estate cleanouts in Glenelg, MD (21737), western Howard County. Upfront pricing, insured crew. Call (443) 518-6074.",
+      "eyebrow": "Glenelg, MD · Western Howard County",
+      "hero_sub": "Garage, basement and outdoor clear-outs on Glenelg's larger properties, plus furniture removal, moving help and full estate cleanouts.",
+      "intro_heading": "Junk Removal for Glenelg's Bigger Properties",
+      "intro": [
+        "Glenelg sits in western Howard County, south of I-70 between Route 32 and Route 97: bigger lots, longer driveways and more room to collect things. Bigger properties usually mean bigger cleanouts, with more of the work happening outdoors.",
+        "We clear out garages and basements, but we also take down and haul away old swing sets, take out hot tubs, clean up patios, and remove the lumber, brush and debris that pile up behind a barn or shed. You get a price up front based on how much space it takes in the truck, and we do all of the lifting and loading.",
+        "If you're getting a house ready to sell, clearing a parent's home, or just reclaiming the garage, call or text us a photo. We'll tell you what it costs and when we can be there."
+      ],
+      "facts": [
+        [
+          "ZIP code",
+          "21737"
+        ],
+        [
+          "County",
+          "Howard County"
+        ],
+        [
+          "Location",
+          "South of I-70, between Route 32 and Route 97"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Garage and basement clear-outs, yard debris, old swing sets, hot tubs, lumber and scrap metal.",
+        "moving": "Local moves and heavy single items, from the house or a detached garage or shed.",
+        "estate": "Whole-property estate and pre-sale cleanouts: house, garage and outbuildings."
+      },
+      "faq_local": [
+        {
+          "q": "Do you handle outdoor cleanups on bigger properties?",
+          "a": "Yes. Yard debris, old swing sets, hot tubs, patio furniture, lumber and scrap metal are all things we haul. Text a photo and we'll quote it."
+        },
+        {
+          "q": "Can you clear out a whole house before we list it?",
+          "a": "Yes. We can empty the house, garage and any outbuildings so it's ready for photos and showings. Usable items get donated rather than thrown out."
+        },
+        {
+          "q": "Is Glenelg part of your regular service area?",
+          "a": "Yes. We cover all of Howard County, including Glenelg and the rest of the western part of the county."
+        }
+      ],
+      "hazmat": "howard",
+      "photos": [
+        "patio-stone",
+        "yard",
+        "estate-living-room"
+      ],
+      "reviews": [
+        "Megan Arthur",
+        "Jack Campbell",
+        "Lina Z"
+      ]
+    },
+    {
+      "slug": "west-friendship-md",
+      "name": "West Friendship",
+      "publish": false,
+      "county": "Howard County",
+      "county_group": "howard",
+      "title": "Junk Removal in West Friendship, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal, hauling and estate cleanouts in West Friendship, MD (21794), home of the Howard County Fairgrounds. Upfront pricing. Call (443) 518-6074.",
+      "eyebrow": "West Friendship, MD · ZIP 21794",
+      "hero_sub": "Garage, shed and basement clear-outs, scrap metal and lumber hauling, furniture removal and full estate cleanouts across West Friendship.",
+      "intro_heading": "Junk Removal in West Friendship",
+      "intro": [
+        "West Friendship is home to the Howard County Fairgrounds, and it still has the open, rural feel the fair celebrates. The properties are larger, many have sheds, barns or detached garages, and the things that collect in them are bigger and heavier than what fits in a curbside bin.",
+        "That's the kind of job we're built for. We haul scrap metal, old lumber, broken outdoor equipment and furniture, clear out garages and sheds, and empty basements and whole houses. You get a price up front based on how much room your items take in the truck, and our crew does all of the lifting.",
+        "We're a short drive from West Friendship, and plenty of our customers call us back again and again for different jobs. Call or text a photo and we'll give you a straight answer on price and timing."
+      ],
+      "facts": [
+        [
+          "ZIP code",
+          "21794"
+        ],
+        [
+          "County",
+          "Howard County"
+        ],
+        [
+          "Landmark",
+          "Howard County Fairgrounds, Fairgrounds Road"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.howardcountymd.gov/arl\" target=\"_blank\" rel=\"noopener\">Alpha Ridge Landfill</a>, Marriottsville (Howard County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Shed, garage and basement clear-outs, scrap metal, old lumber, furniture and appliances.",
+        "moving": "Local moves and heavy single items, including pieces stored in sheds or detached garages.",
+        "estate": "Full-property estate cleanouts, house and outbuildings, handled with care."
+      },
+      "faq_local": [
+        {
+          "q": "Do you take scrap metal and old lumber?",
+          "a": "Yes. Scrap metal and construction materials like wood and drywall are both on our list. Send a photo so we can size the job."
+        },
+        {
+          "q": "Can you clear out a shed or detached garage?",
+          "a": "Yes. Garage and shed clear-outs are a big part of what we do. Let us know about access when you book: gates, long driveways or soft ground."
+        },
+        {
+          "q": "Do you only do junk removal, or other jobs too?",
+          "a": "Junk removal is our main work, but we also do local moves, single-item hauling and estate cleanouts. Plenty of our customers use us for several different jobs through the year."
+        }
+      ],
+      "hazmat": "howard",
+      "photos": [
+        "swingset",
+        "garage",
+        "spare-room"
+      ],
+      "reviews": [
+        "Vic Gladstone",
+        "Amy Letts",
+        "Kevin Sockwell"
+      ]
+    }
+  ],
+  "unbuilt_howard": [
+    "Clarksville",
+    "Woodstock",
+    "Fulton",
+    "Jessup",
+    "Savage",
+    "Laurel",
+    "North Laurel",
+    "Elkridge",
+    "Dayton",
+    "Glenwood",
+    "Highland"
+  ],
+  "photos": {
+    "garage": {
+      "webp": "lp-ba-garage.webp",
+      "jpg": "garage-cleanout.jpg",
+      "caption": "Garage Cleanout",
+      "alt": "Before and after: cluttered garage cleared down to the bare floor"
+    },
+    "basement": {
+      "webp": "lp-ba-basement.webp",
+      "jpg": "basement-cleanout.jpg",
+      "caption": "Basement Cleanout",
+      "alt": "Before and after: unfinished basement packed with bins and clothes, then emptied"
+    },
+    "yard": {
+      "webp": "lp-ba-yard.webp",
+      "jpg": "ba-yard-junk-haul.jpg",
+      "caption": "Yard Junk Haul",
+      "alt": "Before and after: large pile of household junk hauled off a yard"
+    },
+    "hot-tub": {
+      "webp": "lp-ba-hot-tub.webp",
+      "jpg": "ba-hot-tub-removal.jpg",
+      "caption": "Hot Tub Removal",
+      "alt": "Before and after: hot tub removed from a backyard concrete pad"
+    },
+    "estate-living-room": {
+      "webp": "lp-ba-estate-living-room.webp",
+      "jpg": "estate-living-room-cleanout.jpg",
+      "caption": "Estate Cleanout",
+      "alt": "Before and after: estate living room cleared of furniture"
+    },
+    "patio": {
+      "webp": "lp-ba-patio.webp",
+      "jpg": "ba-patio-2.jpeg",
+      "caption": "Patio Clear-Out",
+      "alt": "Before and after: backyard patio cleared of furniture and cabinets"
+    },
+    "patio-stone": {
+      "webp": "lp-ba-patio-stone.webp",
+      "jpg": "ba-patio-1.jpeg",
+      "caption": "Patio Furniture Removal",
+      "alt": "Before and after: stone patio cleared of old furniture"
+    },
+    "swingset": {
+      "webp": "lp-ba-swingset.webp",
+      "jpg": "ba-yard-swingset.jpg",
+      "caption": "Swing Set Removal",
+      "alt": "Before and after: wooden swing set removed from a backyard"
+    },
+    "bedroom": {
+      "webp": "lp-ba-bedroom.webp",
+      "jpg": "ba-bedroom-furniture.jpg",
+      "caption": "Bedroom Furniture Removal",
+      "alt": "Before and after: bedroom cleared of a bed and nightstands"
+    },
+    "dresser": {
+      "webp": "lp-ba-dresser.webp",
+      "jpg": "ba-bedroom-dresser.jpg",
+      "caption": "Dresser Removal",
+      "alt": "Before and after: ornate dresser and mirror removed from a bedroom"
+    },
+    "storage-holiday": {
+      "webp": "lp-ba-storage-holiday.webp",
+      "jpg": "storage-cleanout.jpg",
+      "caption": "Storage Room Cleanout",
+      "alt": "Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor"
+    },
+    "spare-room": {
+      "webp": "lp-ba-spare-room.webp",
+      "jpg": "storage-room-ba.jpg",
+      "caption": "Spare Room Cleanout",
+      "alt": "Before and after: spare room buried in papers, boxes and furniture, cleared to an empty floor"
+    }
+  },
+  "hazmat": {
+    "howard": {
+      "q": "Do you take paint, chemicals or other hazardous materials?",
+      "a": "We don't remove hazardous materials ourselves. Howard County runs a residential household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season; check the <a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county's HHW page</a> for current dates. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
+    },
+    "carroll": {
+      "q": "Do you take paint, chemicals or other hazardous materials?",
+      "a": "We don't remove hazardous materials ourselves. Carroll County holds household hazardous waste collection events, usually in the spring and fall; check the <a href=\"https://www.carrollcountymd.gov/government/directory/public-works/office-of-recycling/\" target=\"_blank\" rel=\"noopener\">county's recycling office</a> for the next date. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
+    }
+  },
+  "holiday": {
+    "slug": "holiday-cleanouts",
+    "title": "Holiday Cleanout Services | Howard County, MD | 410 Odd Jobs",
+    "meta": "Holiday cleanout services in Howard County and nearby: broken lights, old decorations, cluttered garages and storage rooms. Call (443) 518-6074.",
+    "eyebrow": "Seasonal Service · Howard County &amp; Nearby",
+    "h1": "Holiday <em>Cleanout Services</em> in Howard County, MD",
+    "hero_sub": "410 Odd Jobs provides holiday cleanout services across Howard County, clearing the garage, storage room or basement before guests arrive or getting the house back after the holidays. We haul the broken lights, worn-out decorations and everything else in the way.",
+    "points": [
+      [
+        "Before or after the holidays",
+        "clear space before guests arrive, or reset the house once they've gone"
+      ],
+      [
+        "We haul decorations too",
+        "dead light strings, broken ornaments, old artificial trees and torn boxes"
+      ],
+      [
+        "Out with the old",
+        "we take away the couch, TV or mattress the new one replaced"
+      ],
+      [
+        "Upfront volume pricing",
+        "you pay for the space your items take in the truck, with zero hidden fees"
+      ]
+    ],
+    "story_heading": "Why Howard County Homeowners Book Holiday Cleanout Services",
+    "story": [
+      "You go to pull out the decorations and can't reach them. The storage room has filled up since last year. Half the light strings don't light anymore. The artificial tree is missing a section. And somewhere behind all of it is the space you need for the guest bed.",
+      "Our holiday cleanout services fix that in one visit. Point at what's going, and our crew carries it out, loads it and hauls it away. Usable items get donated, which is a good thing to do this time of year, and we recycle what we can."
+    ],
+    "haul_heading": "What Our Holiday Cleanout Services Haul Away",
+    "haul": [
+      [
+        "Lights &amp; decorations",
+        "Dead light strings, broken inflatables, cracked ornaments and worn-out decor"
+      ],
+      [
+        "Old artificial trees",
+        "Bent, broken or just replaced, along with their stands and boxes"
+      ],
+      [
+        "Garage &amp; storage rooms",
+        "The clutter blocking your decorations, your car or your guest space"
+      ],
+      [
+        "Replaced furniture",
+        "The couch, recliner, mattress or dining set that a new one just replaced"
+      ],
+      [
+        "Electronics",
+        "Old TVs, monitors and gadgets swapped out for new ones"
+      ],
+      [
+        "Boxes &amp; packaging",
+        "Piles of shipping boxes and packaging after the gifts are opened"
+      ]
+    ],
+    "timing_heading": "When to Schedule Holiday Cleanout Services",
+    "timing": [
+      [
+        "Before guests arrive",
+        "Clear the guest room, basement or garage so there's room for people and parking. The earlier you book, the more scheduling options you'll have."
+      ],
+      [
+        "After the holidays",
+        "Haul off the boxes, the replaced furniture and the decorations that didn't survive the season."
+      ],
+      [
+        "The New Year reset",
+        "Start the year with a garage you can park in and a storage room you can walk into."
+      ]
+    ],
+    "faq": [
+      {
+        "q": "What do your holiday cleanout services include?",
+        "a": "Anything that gets in the way during the holidays: a storage room or garage you need to get into, a guest room that's become storage, decorations that no longer work, or the furniture and electronics that gifts replaced. Our holiday cleanout services use the same junk removal crew we run all year, just timed around the holidays."
+      },
+      {
+        "q": "Do you take old artificial trees and broken lights?",
+        "a": "Yes. Old artificial trees, dead light strings, broken decorations and the torn boxes they came in are all things we haul."
+      },
+      {
+        "q": "Can you take the old furniture when the new one arrives?",
+        "a": "Yes. We remove the old couch, mattress, recliner or table, and if it helps, we can move the new piece into place while we're there."
+      },
+      {
+        "same_day": true
+      },
+      {
+        "q": "Will you donate items that are still usable?",
+        "a": "Yes. Items in good condition are often donated to local charities, and we recycle as much as we can before anything goes to the landfill."
+      },
+      {
+        "pricing": true,
+        "q": "How much do holiday cleanout services cost?"
+      }
+    ],
+    "photos": [
+      "storage-holiday",
+      "garage",
+      "basement"
+    ],
+    "reviews": [
+      "Laurita Clarke",
+      "Yulan Wu",
+      "Anastasia Brown"
+    ],
+    "how_it_works_heading": "How Our Holiday Cleanout Services Work",
+    "haul_sub": "If it's in the way this season, our holiday cleanout services can take it.",
+    "timing_sub": "There's no wrong time to book holiday cleanout services.",
+    "photos_heading": "Holiday Cleanout Services: Before and After",
+    "photos_sub": "Before and after photos from recent holiday cleanout jobs in Howard County.",
+    "faq_heading": "Holiday Cleanout Services FAQ",
+    "nearby_heading": "Holiday Cleanout Services Near You in Howard County",
+    "nearby_sub": "We provide holiday cleanout services throughout Howard County, including Ellicott City, Columbia, Marriottsville, Glenelg and West Friendship.",
+    "cta_sub": "Call, text a photo, or request a free quote for holiday cleanout services. You'll get a price before we start."
+  },
+  "hub": {
+    "title": "Service Areas | Junk Removal in Howard County &amp; Nearby | 410 Odd Jobs",
+    "meta": "410 Odd Jobs serves all of Howard County, MD: junk removal, moving and hauling, estate and holiday cleanouts in Ellicott City, Columbia, Marriottsville and more. Call (443) 518-6074.",
+    "intro": "We're based in Ellicott City and cover every community in Howard County. Pick your town below for local details, or just call: if you're close, we can probably help.",
+    "reviews": [
+      "Deborah Wilkins",
+      "Noah Terry",
+      "Donna Bisesi"
+    ]
+  },
+  "faq_page": {
+    "title": "Junk Removal FAQ | Pricing, Same-Day Service & More | 410 Odd Jobs",
+    "meta": "Answers about 410 Odd Jobs junk removal in Howard County: pricing, same-day service, what we take, where it goes, moving help and estate cleanouts.",
+    "hero_sub": "Pricing, scheduling, what we take and where it goes. Straight answers before you book, and if yours isn't here, just call or text.",
+    "groups": [
+      {
+        "heading": "Pricing &amp; Booking",
+        "items": [
+          {
+            "shared": "pricing"
+          },
+          {
+            "q": "How do I get a quote?",
+            "a": "Call, text or fill out the quote form. The fastest way is to text a photo of the job to <a href=\"sms:+14435186074\" data-conversion=\"text\" data-call-location=\"faq\">(443) 518-6074</a>. During business hours we usually reply within the hour."
+          },
+          {
+            "shared": "same_day"
+          },
+          {
+            "q": "What are your hours?",
+            "a": "Monday through Saturday, 8am to 6pm."
+          },
+          {
+            "q": "Do I need to be home during the job?",
+            "a": "Not always. We've done jobs for customers who couldn't be there in person and kept them updated before, during and after. Tell us how we'll get access when you book."
+          },
+          {
+            "shared": "insured"
+          }
+        ]
+      },
+      {
+        "heading": "What We Take",
+        "items": [
+          {
+            "q": "What kinds of items do you remove?",
+            "a": "Furniture (sofas, mattresses, bed frames), appliances (fridges, stoves, washers), yard waste and debris, construction materials like wood and drywall, electronics and scrap metal, and hot tubs. We also clear out attics, basements, garages, sheds and storage units."
+          },
+          {
+            "q": "Can you get big furniture out of a tight space?",
+            "a": "Yes. When a piece won't fit through a doorway or stairwell, we take it apart rather than force it, and we're careful with walls and floors on the way out."
+          },
+          {
+            "hazmat": true
+          },
+          {
+            "shared": "where_it_goes"
+          }
+        ]
+      },
+      {
+        "heading": "Moving, Estates &amp; Holidays",
+        "items": [
+          {
+            "q": "Do you do moves too, or just junk removal?",
+            "a": "Both. We do local residential moves, single heavy items, furniture delivery and loading help, including loading PODS and other moving containers."
+          },
+          {
+            "q": "Can you help clear out a parent's or loved one's home?",
+            "a": "Yes. Estate cleanouts are work we do often. We can go room by room and handle everything you don't want to keep, and you don't need to sort it all before we arrive."
+          },
+          {
+            "q": "Do you do holiday cleanouts?",
+            "a": "Yes. We clear garages and storage rooms before guests arrive, and haul away broken lights, old artificial trees and the furniture new gifts replaced. See <a href=\"/holiday-cleanouts/\">holiday cleanouts</a>."
+          }
+        ]
+      },
+      {
+        "heading": "Where We Work",
+        "items": [
+          {
+            "q": "What areas do you serve?",
+            "a": "All of Howard County, including Ellicott City, Columbia, Clarksville, Marriottsville, Glenelg and West Friendship. <a href=\"/service-areas/\">See every area we serve</a>."
+          },
+          {
+            "q": "I'm not on your list. Can you still help?",
+            "a": "Maybe. Give us a call at <a href=\"tel:4435186074\" data-conversion=\"call\" data-call-location=\"faq\">(443) 518-6074</a> and we'll let you know."
+          }
+        ]
+      }
+    ],
+    "hazmat": {
+      "q": "Do you take paint, chemicals or other hazardous materials?",
+      "a": "We don't remove hazardous materials ourselves. Howard County runs a household hazardous waste drop-off at Alpha Ridge Landfill on Saturdays during the season; check the <a href=\"https://www.howardcountymd.gov/HHW\" target=\"_blank\" rel=\"noopener\">county's HHW page</a> for current dates. Many items people assume are hazardous aren't, so ask us. We'll clear out everything else."
+    },
+    "reviews": [
+      "Jenna Milito",
+      "Scott White",
+      "Deborah Wilkins"
+    ]
+  },
+  "work_page": {
+    "title": "Our Work | Junk Removal Before &amp; After Photos | 410 Odd Jobs",
+    "meta": "Before and after photos of real 410 Odd Jobs cleanouts in and around Howard County: garages, basements, estates, yards and hot tubs, plus our crew at work.",
+    "hero_sub": "Real before and after photos from our jobs: garages, basements, estates, yards and hot tubs, plus the crew who does the lifting.",
+    "extra_ba": [
+      {
+        "src": "storage-cleanout.jpg",
+        "label": "Storage Room Cleanout",
+        "alt": "Before and after: storage room with an old artificial Christmas tree, bikes and boxes, cleared to the bare floor"
+      }
+    ],
+    "reviews": [
+      "Engi AbuHaraz",
+      "Laura Rosenberg",
+      "Lina Z"
+    ]
+  },
+  "deferred_towns": [
+    {
+      "slug": "eldersburg-md",
+      "name": "Eldersburg",
+      "county": "Carroll County",
+      "county_group": "carroll",
+      "title": "Junk Removal in Eldersburg, MD | 410 Odd Jobs LLC",
+      "meta": "Junk removal, moving help and garage and estate cleanouts in Eldersburg, MD. Local, owner-led crew with upfront volume pricing. Call or text (443) 518-6074.",
+      "eyebrow": "Eldersburg, MD · Carroll County",
+      "hero_sub": "Garage clear-outs, furniture and appliance removal, moving help and estate cleanouts across Eldersburg, from the Liberty Road corridor out toward the reservoir.",
+      "intro_heading": "Junk Removal for Eldersburg Homes",
+      "intro": [
+        "Eldersburg is one of the largest communities in Carroll County, centered where Liberty Road (Route 26) meets Route 32, with Liberty Reservoir along its eastern edge. It's mostly family neighborhoods, and family neighborhoods fill up garages, basements and spare rooms.",
+        "That's exactly the kind of work we do: clearing a garage so a car fits again, hauling out the couch that got replaced, emptying a basement before a move, or loading a moving container. You get a price up front based on how much space your items take in the truck, and our crew does every bit of the lifting.",
+        "Carroll County residents can self-haul to the Northern Landfill in Westminster, but that means borrowing a truck, loading it yourself and paying the disposal fee. We load, haul, donate what's still usable, and recycle what we can."
+      ],
+      "facts": [
+        [
+          "Mailing address",
+          "Most Eldersburg addresses use Sykesville, MD 21784"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Main roads",
+          "Liberty Road (Route 26) and Route 32"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Garage and basement clear-outs, old furniture, mattresses, appliances and outdoor junk.",
+        "moving": "Local moves, single heavy items, and loading help for PODS and other moving containers.",
+        "estate": "Full-house estate cleanouts and pre-sale clear-outs, handled carefully from start to finish."
+      },
+      "faq_local": [
+        {
+          "q": "Do you serve Eldersburg even though it's in Carroll County?",
+          "a": "Yes. Eldersburg is a short drive from our Howard County base, and we're glad to come out. Just tell us your address when you book."
+        },
+        {
+          "q": "My mailing address says Sykesville. Is that you?",
+          "a": "Yes. Most Eldersburg homes share the Sykesville 21784 ZIP code, so it's common for an Eldersburg address to read Sykesville. We cover both."
+        },
+        {
+          "q": "Can you help load a PODS or moving container?",
+          "a": "Yes. We do loading help as well as full local moves. Customers have had us load their containers ahead of a move."
+        }
+      ],
+      "hazmat": "carroll",
+      "photos": [
+        "garage",
+        "bedroom",
+        "patio"
+      ],
+      "reviews": [
+        "Brian Auth",
+        "Engi AbuHaraz",
+        "Alex Sullivan"
+      ]
+    },
+    {
+      "slug": "sykesville-md",
+      "name": "Sykesville",
+      "county": "Carroll County",
+      "county_group": "carroll",
+      "title": "Junk Removal in Sykesville, MD | 410 Odd Jobs LLC",
+      "meta": "Careful junk removal, furniture hauling and estate cleanouts in Sykesville, MD, including older homes near historic Main Street. Call (443) 518-6074.",
+      "eyebrow": "Sykesville, MD · Carroll County",
+      "hero_sub": "Basement and attic clear-outs, furniture removal and full estate cleanouts in Sykesville, with extra care for older homes near historic Main Street.",
+      "intro_heading": "Careful Junk Removal in Historic Sykesville",
+      "intro": [
+        "Sykesville is a small town in southern Carroll County, just across the Patapsco River from western Howard County. Its historic Main Street runs up from the 1883 B&amp;O railroad station, which is now Baldwin's Station restaurant. The houses around it are older, and older houses come with narrow stairs, tight doorways and basements that have been collecting things for decades.",
+        "That changes how a job goes. We protect walls and floors on the way out, and when a dresser or sectional won't fit through a doorway, we take it apart rather than force it. You get a price up front based on how much space the items take in the truck, and we do all of the lifting.",
+        "A lot of our work is estate and family cleanouts: a parent's house, a long-term rental, or a basement nobody has gone through in years. We work at your pace, set aside anything you want to keep, and donate what's still usable."
+      ],
+      "facts": [
+        [
+          "ZIP code",
+          "21784 (shared with Eldersburg)"
+        ],
+        [
+          "County",
+          "Carroll County"
+        ],
+        [
+          "Landmark",
+          "The 1883 B&amp;O station on Main Street, now Baldwin's Station"
+        ],
+        [
+          "Self-haul option",
+          "<a href=\"https://www.carrollcountymd.gov/government/directory/public-works/solid-waste/landfill\" target=\"_blank\" rel=\"noopener\">Northern Landfill</a>, Westminster (Carroll County residents only)"
+        ],
+        [
+          "Hours",
+          "Mon–Sat, 8am–6pm"
+        ]
+      ],
+      "services": {
+        "junk": "Basement, attic and garage clear-outs, old furniture, appliances and electronics.",
+        "moving": "Local moves and single heavy items, with care for narrow stairs and older floors.",
+        "estate": "Estate and family cleanouts at your pace, with keepsakes set aside and usable items donated."
+      },
+      "faq_local": [
+        {
+          "q": "My house is older with narrow stairs. Can you get big furniture out without damage?",
+          "a": "Yes. We protect walls and floors, and if a piece won't fit through a doorway or stairwell, we take it apart rather than force it. Customers have told us we got oversized furniture out without touching a wall."
+        },
+        {
+          "q": "Can you help clear out a parent's house?",
+          "a": "Yes, and it's work we do often. We can go room by room, set aside anything you want to keep, and handle the rest. You don't need to sort everything before we arrive."
+        },
+        {
+          "q": "Is Sykesville in Howard County or Carroll County?",
+          "a": "Sykesville is in Carroll County, right across the Patapsco River from Howard County. We serve both sides of the river."
+        }
+      ],
+      "hazmat": "carroll",
+      "photos": [
+        "basement",
+        "dresser",
+        "estate-living-room"
+      ],
+      "reviews": [
+        "Sarah Monge",
+        "Scott White",
+        "Justin Miller"
+      ]
+    }
+  ],
+  "_deferred_note": "Eldersburg and Sykesville (Carroll County) are kept here, unbuilt: Ahmad doesn't regularly work there (call, Dec 2026). Move back into towns[] if that changes."
+}

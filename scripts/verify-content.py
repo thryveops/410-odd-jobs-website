@@ -267,6 +267,105 @@ def check_orientation(index_html):
             fail(f"{name}: EXIF orientation={value} (will render rotated; bake it in)")
 
 
+def generated_pages():
+    pages = [os.path.join(ROOT, "service-areas", "index.html"),
+             os.path.join(ROOT, "holiday-cleanouts", "index.html"),
+             os.path.join(ROOT, "faq", "index.html"),
+             os.path.join(ROOT, "our-work", "index.html")]
+    area_dir = os.path.join(ROOT, "service-areas")
+    if os.path.isdir(area_dir):
+        for slug in sorted(os.listdir(area_dir)):
+            page = os.path.join(area_dir, slug, "index.html")
+            if os.path.isfile(page):
+                pages.append(page)
+    return [p for p in pages if os.path.exists(p)]
+
+
+def held_back_slugs():
+    """Town slugs that data/pages.json keeps out of search for now."""
+    with open(os.path.join(ROOT, "data", "pages.json"), encoding="utf-8") as fh:
+        towns = json.load(fh)["towns"]
+    return {t["slug"] for t in towns if not t.get("publish", False)}
+
+
+def check_generated(reviews_html):
+    """The town and holiday pages built by scripts/build-pages.py."""
+    pages = generated_pages()
+    if not pages:
+        return
+    total = len(review_cards(reviews_html))
+    sitemap = read(os.path.join(ROOT, "sitemap.xml"))
+    held = held_back_slugs()
+    titles, metas = Counter(), Counter()
+    linkable = set()
+
+    for path in pages:
+        rel = os.path.relpath(path, ROOT)
+        url = "/" + os.path.dirname(rel).replace(os.sep, "/") + "/"
+        html = read(path)
+
+        # Stated review counts must match the real card count.
+        for n in re.findall(r"data-review-count(?![-\w])[^>]*>\s*(\d+)\s*<", html):
+            if int(n) != total:
+                fail(f"{rel}: states {n} reviews but {total} cards exist")
+
+        # Every image and internal link must resolve.
+        for ref in set(re.findall(r'(?:src|srcset|href)="(/[^"#?]*)', html)):
+            target = os.path.join(ROOT, ref.lstrip("/"))
+            if not (os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html"))):
+                fail(f"{rel}: broken reference {ref}")
+
+        # Quoted reviews must be word-for-word what the customer wrote.
+        for quote in re.findall(r'<div class="proof-card">.*?<p>(.*?)</p>', html, re.S):
+            if quote not in reviews_html:
+                fail(f"{rel}: quoted review not found verbatim in reviews.html: {quote[:50]!r}...")
+
+        slug = os.path.basename(os.path.dirname(rel))
+        in_sitemap = f"https://410oddjobs.com{url}" in sitemap
+        noindexed = 'name="robots" content="noindex' in html
+        if slug in held:
+            # Held back: no sitemap entry, and a noindex tag so that deploying
+            # the file cannot get it indexed ahead of its batch.
+            if in_sitemap:
+                fail(f"{rel}: held back by pages.json but still in sitemap.xml")
+            if not noindexed:
+                fail(f"{rel}: held back by pages.json but has no noindex tag")
+        else:
+            if not in_sitemap:
+                fail(f"{rel}: {url} is missing from sitemap.xml")
+            if noindexed:
+                fail(f"{rel}: published but carries a noindex tag")
+        linkable |= {ref for ref in re.findall(r'href="(/service-areas/[^"#?]+/)', html)}
+
+        title = re.search(r"<title>(.*?)</title>", html)
+        meta = re.search(r'<meta name="description" content="([^"]*)"', html)
+        titles[title.group(1) if title else None] += 1
+        metas[meta.group(1) if meta else None] += 1
+
+    # Duplicate titles or descriptions are the clearest sign of templated
+    # pages, which is exactly what these pages must not look like.
+    for label, counter in (("title", titles), ("meta description", metas)):
+        for value, count in counter.items():
+            if value is None:
+                fail(f"a generated page has no {label}")
+            elif count > 1:
+                fail(f"{count} generated pages share the same {label}: {value[:60]!r}")
+
+    for ref in sorted(linkable):
+        if os.path.basename(ref.rstrip("/")) in held:
+            fail(f"a generated page links to held-back town page {ref}")
+
+    index = read(os.path.join(ROOT, "index.html"))
+    for ref in sorted(set(re.findall(r'href="(/service-areas/[^"#?]+/)', index))):
+        if os.path.basename(ref.rstrip("/")) in held:
+            fail(f"index.html links to held-back town page {ref}")
+
+    live = len(pages) - sum(1 for p in pages
+                            if os.path.basename(os.path.dirname(p)) in held)
+    notes.append(f"{len(pages)} generated pages ({live} live, {len(held)} held back): "
+                 "counts, links, reviews and sitemap ok")
+
+
 def main():
     index_html = read(INDEX)
     reviews_html = read(REVIEWS)
@@ -275,6 +374,7 @@ def main():
     check_gallery(index_html)
     check_references(index_html, reviews_html)
     check_orientation(index_html)
+    check_generated(reviews_html)
 
     for note in notes:
         print(f"  ok  {note}")
