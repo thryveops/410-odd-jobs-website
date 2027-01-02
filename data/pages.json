@@ -157,6 +157,10 @@
               "a": "Yes. 410 Odd Jobs is based in Ellicott City and owner-led, not a national franchise."
             },
             {
+              "q": "Do you offer same-day junk removal in Ellicott City?",
+              "a": "Yes, depending on team availability, and an additional charge may apply. Call or text <a href=\"tel:4435186074\" data-conversion=\"call\" data-call-location=\"faq\">(443) 518-6074</a> to check today's schedule."
+            },
+            {
               "q": "My house is near Main Street and parking is tight. Can you still do the job?",
               "a": "Usually, yes. Tell us about parking, steps and access when you book, and we'll plan where the truck goes before we arrive."
             },
@@ -427,6 +431,10 @@
             {
               "q": "I'm on the Carroll County or Baltimore County side. Do you still come out?",
               "a": "Yes. We serve all of Marriottsville no matter which county your address is in."
+            },
+            {
+              "q": "Can you come out to Marriottsville the same day?",
+              "a": "Yes, depending on team availability, and an additional charge may apply. Next-day is often easier to fit in. Call or text <a href=\"tel:4435186074\" data-conversion=\"call\" data-call-location=\"faq\">(443) 518-6074</a> and we'll tell you what's open."
             },
             {
               "q": "Can you get a truck back to a shed at the far end of my property?",
@@ -879,8 +887,8 @@
     "cta_sub": "Call, text a photo, or request a free quote for holiday cleanout services. You'll get a price before we start."
   },
   "hub": {
-    "title": "Service Areas | Junk Removal in Howard County &amp; Nearby | 410 Odd Jobs",
-    "meta": "410 Odd Jobs serves all of Howard County, MD: junk removal, moving and hauling, estate and holiday cleanouts in Ellicott City, Columbia, Marriottsville and more. Call (443) 518-6074.",
+    "title": "Service Areas in Howard County, MD | 410 Odd Jobs",
+    "meta": "Junk removal, moving, hauling and cleanouts across Howard County, MD, including Ellicott City, Columbia and Marriottsville. Call (443) 518-6074.",
     "intro": "We're based in Ellicott City and cover every community in Howard County. Pick your town below for local details, or just call: if you're close, we can probably help.",
     "reviews": [
       "Deborah Wilkins",
@@ -889,7 +897,7 @@
     ]
   },
   "faq_page": {
-    "title": "Junk Removal FAQ | Pricing, Same-Day Service & More | 410 Odd Jobs",
+    "title": "Junk Removal FAQ: Pricing & Same-Day | 410 Odd Jobs",
     "meta": "Answers about 410 Odd Jobs junk removal in Howard County: pricing, same-day service, what we take, where it goes, moving help and estate cleanouts.",
     "hero_sub": "Pricing, scheduling, what we take and where it goes. Straight answers before you book, and if yours isn't here, just call or text.",
     "groups": [
