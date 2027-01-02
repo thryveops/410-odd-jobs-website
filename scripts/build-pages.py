@@ -494,7 +494,29 @@ def trust_strip(review_total):
 """
 
 
-def photos_section(keys, catalog, title, sub):
+def jobs_html(jobs, catalog):
+    """Real jobs in this town: one crew photo beside a short description."""
+    cards = []
+    for j in jobs:
+        p = catalog[j["photo"]]
+        cards.append(f"""
+      <article class="job-card">
+        <picture>
+          <source srcset="/assets/images/{p['webp']}" type="image/webp">
+          <img src="/assets/images/{p['jpg']}" width="900" height="1200" alt="{esc(p['alt'])}" loading="lazy" decoding="async">
+        </picture>
+        <div class="job-text">
+          <h3>{j['h3']}</h3>
+          <p>{j['text']}</p>
+        </div>
+      </article>""")
+    one = " job-grid-one" if len(jobs) == 1 else ""
+    return f"""
+    <div class="job-grid{one}">{''.join(cards)}
+    </div>"""
+
+
+def photos_section(keys, catalog, title, sub, jobs=()):
     figs = []
     for key in keys:
         p = catalog[key]
@@ -513,7 +535,7 @@ def photos_section(keys, catalog, title, sub):
     return f"""
 <section class="results">
   <div class="container">
-    <h2 class="section-title">{title}</h2>
+    <h2 class="section-title">{title}</h2>{jobs_html(jobs, catalog) if jobs else ""}
     <p class="section-sub">{sub}</p>
     <div class="ba-grid">{''.join(figs)}
     </div>
@@ -835,7 +857,8 @@ def render_blocks(town, data, reviews):
         kind = b["type"]
         if kind == "photos":
             out.append(photos_section(
-                town["photos"], data["photos"], b["heading"], b.get("sub", DEFAULT_PHOTOS_SUB)))
+                town["photos"], data["photos"], b["heading"], b.get("sub", DEFAULT_PHOTOS_SUB),
+                b.get("jobs", ())))
             prev = "dark"
             continue
         if kind == "reviews":

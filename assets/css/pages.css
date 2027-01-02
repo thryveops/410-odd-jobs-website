@@ -713,3 +713,26 @@ a.chip:hover { border-color: var(--red); color: var(--red-light); }
   .timing li { grid-template-columns: 2.4rem 1fr; }
   .timing li::before { width: 2.4rem; height: 2.4rem; font-size: 1rem; }
 }
+
+/* ─── REAL JOBS (town pages) ─────────────────────────── */
+.job-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin: 1.6rem 0 2.2rem; }
+.job-card {
+  background: var(--black-2); border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden;
+}
+.job-card picture, .job-card img { display: block; width: 100%; }
+.job-card img { height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.job-text { padding: 1.1rem 1.2rem 1.3rem; }
+.job-text h3 {
+  font-family: var(--font-head); font-weight: 600; text-transform: uppercase;
+  font-size: 1.2rem; letter-spacing: 0.02em; margin-bottom: 0.45rem;
+}
+.job-text p { color: oklch(85% 0.015 258); }
+.job-grid-one { grid-template-columns: 1fr; max-width: 52rem; margin-left: auto; margin-right: auto; }
+.job-grid-one .job-card { display: grid; grid-template-columns: 2fr 3fr; align-items: center; }
+.job-grid-one .job-text { padding: 1.5rem 2rem; }
+@media (max-width: 700px) {
+  .job-grid, .job-grid-one .job-card { grid-template-columns: 1fr; }
+  .job-grid { max-width: 420px; margin-left: auto; margin-right: auto; }
+  .job-grid-one .job-text { padding: 1.1rem 1.2rem 1.3rem; }
+}

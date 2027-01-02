@@ -25,8 +25,11 @@
     "is not in reviews.html fails the build.",
     "",
     "Photos are before/after composites (9:16) from assets/images. Captions say",
-    "what the job was, never where it was: we do not know which town each photo",
-    "was taken in, so no caption may imply it.",
+    "what the job was. Only say where when Ahmad told us: photos whose key starts",
+    "with a town name, plus \"swingset\" (Ellicott City), have a confirmed town and",
+    "belong only on that town's page. For every other photo the town is unknown,",
+    "so no caption may imply it. A photos block can also carry \"jobs\": a list of",
+    "photo (a single 3:4 shot), h3 and text, shown above the before/after grid.",
     "",
     "Facts about towns and county facilities were checked against county sites",
     "and other public sources in Dec 2026. Anything Ahmad must confirm about how",
@@ -112,7 +115,20 @@
         },
         {
           "type": "photos",
-          "heading": "Recent Ellicott City Junk Removal Jobs"
+          "heading": "Recent Ellicott City Junk Removal Jobs",
+          "sub": "Before and after, from recent Ellicott City jobs.",
+          "jobs": [
+            {
+              "photo": "ellicott-estate-truck",
+              "h3": "Estate Clear-Out",
+              "text": "We cleared furniture, lamps, bins and household items out of an Ellicott City basement. Two of the before and after photos below are from this job."
+            },
+            {
+              "photo": "ellicott-clearout-truck",
+              "h3": "Furniture Clear-Out",
+              "text": "Leather seating, a wood cabinet, tables and more, loaded up by our crew in Ellicott City."
+            }
+          ]
         },
         {
           "type": "cards",
@@ -173,9 +189,9 @@
         }
       ],
       "photos": [
-        "spare-room",
-        "dresser",
-        "basement"
+        "ellicott-estate-basement-1",
+        "ellicott-estate-basement-2",
+        "swingset"
       ],
       "reviews": [
         "Todd Edwards",
@@ -264,7 +280,15 @@
         },
         {
           "type": "photos",
-          "heading": "Recent Junk Removal Jobs Near Columbia"
+          "heading": "Recent Junk Removal Jobs in Columbia",
+          "sub": "Before and after, from one Columbia home.",
+          "jobs": [
+            {
+              "photo": "columbia-estate-truck",
+              "h3": "Estate Clear-Out Before a Home Sale",
+              "text": "This Columbia home was being prepared for the market. We cleared out furniture, books, boxes and household items. The before and after photos below are from the same job."
+            }
+          ]
         },
         {
           "type": "faq",
@@ -311,9 +335,9 @@
         }
       ],
       "photos": [
-        "bedroom",
-        "garage",
-        "patio"
+        "columbia-estate-living-room",
+        "columbia-estate-office",
+        "columbia-estate-bedroom"
       ],
       "reviews": [
         "Logan Edwards",
@@ -387,7 +411,14 @@
         },
         {
           "type": "photos",
-          "heading": "Recent Junk Removal Jobs Near Marriottsville"
+          "heading": "Recent Junk Removal Jobs Near Marriottsville",
+          "jobs": [
+            {
+              "photo": "marriottsville-moving-truck",
+              "h3": "Moving Job in Marriottsville",
+              "text": "We handle moves as well as junk removal. On this Marriottsville job, our crew loaded up shelving, filing cabinets and more."
+            }
+          ]
         },
         {
           "type": "faq",
@@ -431,7 +462,7 @@
       ],
       "photos": [
         "hot-tub",
-        "swingset",
+        "garage",
         "yard"
       ],
       "reviews": [
@@ -568,7 +599,7 @@
       ],
       "hazmat": "howard",
       "photos": [
-        "swingset",
+        "hot-tub",
         "garage",
         "spare-room"
       ],
@@ -664,6 +695,60 @@
       "jpg": "storage-room-ba.jpg",
       "caption": "Spare Room Cleanout",
       "alt": "Before and after: spare room buried in papers, boxes and furniture, cleared to an empty floor"
+    },
+    "columbia-estate-bedroom": {
+      "webp": "job-columbia-estate-bedroom.webp",
+      "jpg": "job-columbia-estate-bedroom.jpg",
+      "caption": "Bedroom Clear-Out",
+      "alt": "Before and after: Columbia bedroom with books, clothes and boxes on the floor, then cleared out"
+    },
+    "columbia-estate-office": {
+      "webp": "job-columbia-estate-office.webp",
+      "jpg": "job-columbia-estate-office.jpg",
+      "caption": "Bookcases and Books Removed",
+      "alt": "Before and after: Columbia room with two full bookcases, then emptied to the hardwood floor"
+    },
+    "columbia-estate-living-room": {
+      "webp": "job-columbia-estate-living-room.webp",
+      "jpg": "job-columbia-estate-living-room.jpg",
+      "caption": "Living Room Clear-Out",
+      "alt": "Before and after: Columbia living room full of bags, boxes and household items, then cleared out"
+    },
+    "ellicott-estate-basement-1": {
+      "webp": "job-ellicott-estate-basement-1.webp",
+      "jpg": "job-ellicott-estate-basement-1.jpg",
+      "caption": "Estate Basement Clear-Out",
+      "alt": "Before and after: Ellicott City basement with ottomans, cushions and boxes, then cleared out"
+    },
+    "ellicott-estate-basement-2": {
+      "webp": "job-ellicott-estate-basement-2.webp",
+      "jpg": "job-ellicott-estate-basement-2.jpg",
+      "caption": "Basement Furniture Removal",
+      "alt": "Before and after: Ellicott City basement with a table, rug, lamps and furniture, then cleared out"
+    },
+    "columbia-estate-truck": {
+      "webp": "job-columbia-estate-truck.webp",
+      "jpg": "job-columbia-estate-truck.jpg",
+      "caption": "",
+      "alt": "410 Odd Jobs crew member beside a truck loaded with bins, boxes and furniture in Columbia, MD"
+    },
+    "ellicott-clearout-truck": {
+      "webp": "job-ellicott-clearout-truck.webp",
+      "jpg": "job-ellicott-clearout-truck.jpg",
+      "caption": "",
+      "alt": "Two 410 Odd Jobs crew members with a truck loaded with furniture in Ellicott City, MD"
+    },
+    "ellicott-estate-truck": {
+      "webp": "job-ellicott-estate-truck.webp",
+      "jpg": "job-ellicott-estate-truck.jpg",
+      "caption": "",
+      "alt": "Two 410 Odd Jobs crew members with a truck loaded from an estate clear-out in Ellicott City, MD"
+    },
+    "marriottsville-moving-truck": {
+      "webp": "job-marriottsville-moving-truck.webp",
+      "jpg": "job-marriottsville-moving-truck.jpg",
+      "caption": "",
+      "alt": "Two 410 Odd Jobs crew members with a truck loaded with shelving and filing cabinets in Marriottsville, MD"
     }
   },
   "hazmat": {
